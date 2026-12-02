@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Toggle actions · Avatar Suite manual</title>
+<meta name="description" content="Actions are what a toggle changes, such as an object, a blendshape or a material property.">
+<link rel="canonical" href="https://sairenix.github.io/vpm/docs/avatar-suite/toggle-actions">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sai's VRChat tools">
+<meta property="og:title" content="Toggle actions · Avatar Suite manual">
+<meta property="og:description" content="Actions are what a toggle changes, such as an object, a blendshape or a material property.">
+<meta property="og:url" content="https://sairenix.github.io/vpm/docs/avatar-suite/toggle-actions">
+<meta property="og:image" content="https://sairenix.github.io/vpm/docs/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Avatar Suite: Unity editor tools for VRChat avatars">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2C2C84">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230C1022'/%3E%3Cpath d='M16 6 L18 14 L26 16 L18 18 L16 26 L14 18 L6 16 L14 14 Z' fill='%23B6A9F2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="../assets/docs.css?v=c18340d1">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../assets/docs.js?v=c18340d1" defer></script>
+</head>
+<body class="doc" data-search="search.json">
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="./"><img src="../assets/toggle.png" alt=""><b>Avatar Suite</b><span>manual</span></a>
+    <button class="search" type="button" data-open-search><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>Search the manual<span class="kbd">Ctrl K</span></button>
+    <nav class="links" aria-label="Site">
+      <a href="changelog">Changelog</a>
+      <a href="../../">Package listing</a>
+    </nav>
+  </header>
+  <div class="cols">
+    <button class="navbtn" type="button" aria-expanded="false" aria-controls="side"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>Contents<span>Toggle actions</span></button>
+    <aside class="side" id="side" aria-label="Manual">
+      <div><h4>Start</h4><div class="nav">
+        <a href="overview"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 11v6M12 7h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>What is Avatar Suite?</a>
+        <a href="getting-started"><img src="../assets/tab-home.png" alt="">Getting started</a>
+        <a href="first-avatar"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h5v-5h5V8h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Your first avatar</a>
+      </div></div>
+      <div><h4>Working on the avatar</h4><div class="nav">
+        <a href="toggles"><img src="../assets/tab-toggles.png" alt="">Toggles</a>
+        <a class="sub on" aria-current="page" href="toggle-actions">Toggle actions</a>
+        <a href="poiyomi"><img src="../assets/tab-poiyomi.png" alt="">Poiyomi</a>
+        <a href="materials"><img src="../assets/tab-materials.png" alt="">Material looks</a>
+        <a href="outfits"><img src="../assets/tab-outfits.png" alt="">Outfits</a>
+      </div></div>
+      <div><h4>Checking it</h4><div class="nav">
+        <a href="validator"><img src="../assets/tab-validator.png" alt="">Validator</a>
+        <a href="performance"><img src="../assets/tab-performance.png" alt="">Performance</a>
+      </div></div>
+      <div><h4>Project</h4><div class="nav">
+        <a href="organizer"><img src="../assets/tab-organizer.png" alt="">Organizer</a>
+        <a href="imports"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Imports and folders</a>
+        <a href="settings"><img src="../assets/tab-settings.png" alt="">Settings</a>
+      </div></div>
+      <div><h4>More</h4><div class="nav">
+        <a href="editor-tools"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16M5 8h6M5 14h6M5 20h6M15 8h4M15 14h4M15 20h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Editor tools</a>
+        <a href="output"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>What Build writes</a>
+        <a href="development"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M3 6h.01M3 12h.01M3 18h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Development</a>
+      </div></div>
+    </aside>
+    <main class="main">
+      <div class="crumb"><a href="../">Docs</a><span aria-hidden="true">/</span><a href="./">Avatar Suite</a><span aria-hidden="true">/</span><span>Working on the avatar</span><span aria-hidden="true">/</span><span>Toggle actions</span></div>
+      <h1>Toggle actions</h1>
+      <p class="lede">Actions are what a toggle changes, such as an object, a blendshape or a material property. This page lists each action's fields, how slider points work, and the rules a toggle can use to change other controls.</p>
+<p>In the <a href="toggles">Toggles</a> tab, <strong>+ Action</strong> under <strong>What it does</strong> adds an <strong>Object on or off</strong>, <strong>Blend shape</strong> or <strong>Material property</strong> action. Each action is a row of two lines: what it changes, then its values. <strong>⋯</strong> at the end of the row, or right-clicking it, has <strong>Remove</strong> (and <strong>Import from clip…</strong> on a slider). An action added since the last build has a blue left edge. Anything else the avatar's clips animate shows as a plain line and is kept as it is; only its values change.</p>
+<h2 id="action-types">Action types <a class="anc" href="#action-types" aria-label="Link to Action types">#</a></h2>
+<div class="tbl"><table><thead><tr><th>Action</th><th>On a toggle</th><th>On a slider</th></tr></thead><tbody><tr><td><strong>Object on or off</strong></td><td><strong>Hidden</strong> or <strong>Shown</strong>, when off and when on</td><td><strong>Hidden</strong> or <strong>Shown</strong> at each point</td></tr><tr><td><strong>Blend shape</strong></td><td>Off value and On value</td><td>A value at each point</td></tr><tr><td><strong>Material property</strong></td><td>Off value and On value</td><td>A value at each point</td></tr></tbody></table></div>
+<p>To set up material properties and UV tile discard, use the <a href="poiyomi">Poiyomi tab</a>. A hidden tile is a material property, <code>_UDIMDiscardRow{v}_{u}</code>, at 1 while hidden.</p>
+<h2 id="action-fields">Action fields <a class="anc" href="#action-fields" aria-label="Link to Action fields">#</a></h2>
+<p>The first line of a row has the action's fields, left to right:</p>
+<ul><li><strong>Type:</strong> <strong>Object</strong>, <strong>Blend shape</strong> or <strong>Material</strong>. Changing it keeps the object.</li><li><strong>Object:</strong> the object it changes, in the avatar. Pick it, or drag it from the Hierarchy. When the object isn't on the avatar, the field shows <strong>Missing (Game Object)</strong> with an amber border; hover it for its path. The action keeps the path, so the object shows again once it's back at that path. After a new export, the <a href="imports#re-export-changes">Re-export changes</a> window can fix paths for you.</li><li><strong>Blend shape:</strong> the blendshape on the object's Skinned Mesh Renderer, picked from its mesh, or typed when the object has none.</li><li><strong>Material slot:</strong> the material on the renderer the property is read from, for example <strong>Slot 2 · Face</strong>. It shows when the renderer has more than one material.</li><li><strong>Property:</strong> the shader property, for example <code>_EmissionStrength</code>. It applies to every material on that renderer with the property. Mark Poiyomi properties <a href="poiyomi#marking-properties-for-animation">for animation</a> first. Type the property's own name: when the slot's material marks it Renamed Animated, Avatar Suite adds the material's suffix (<code>_EmissionStrength_Face</code>), locked or not; hover the field to see the name the animation uses. Changing the slot changes the suffix.</li></ul>
+<p>The second line has the values:</p>
+<ul><li>On a toggle or button: <strong>When off</strong> and <strong>When on</strong> for an object, <strong>Off</strong> and <strong>On</strong> for the rest.</li><li>On a slider: one value per point, in columns under the points' percentages (see <a href="#slider-points">Slider points</a>).</li><li>On a group option or a puppet direction: see <a href="toggles#exclusive-groups">Exclusive groups</a> and <a href="toggles#puppets">Puppets</a>.</li></ul>
+<p>If several controls in the blend tree drive the same property, the highest value wins, up to a limit; an <strong>i</strong> at the end of the action's row says so. See <a href="toggles#shared-values-and-colors">Shared values and colors</a>.</p>
+<details>
+<summary>Colors and textures</summary>
+<ul><li>A color is one row, with a color field and its hex code for each value. Build writes one action per channel, for example <code>_Color.r</code>. A vector shows one row per channel.</li><li>Textures can't be animated in a blend tree. For tiling and offset, use <code>&lt;texture&gt;_ST</code>, for example <code>_MainTex_ST.x</code>.</li></ul>
+</details>
+<h2 id="slider-points">Slider points <a class="anc" href="#slider-points" aria-label="Link to Slider points">#</a></h2>
+<p>A slider blends between its points, spread evenly from 0% to 100%. <strong>Values at [n] points</strong> under <strong>What it does</strong> sets how many (2 to 16); each action row has a value at each point, under the point's percentage. Changing the number resamples every action's values at the new points, read off the line through the old ones, as a change not built yet; the slider gets a warning to check them. An action whose number of values doesn't match the points (made by hand) is resampled at Build, with a warning.</p>
+<h3 id="snapping-to-steps">Snapping to steps <a class="anc" href="#snapping-to-steps" aria-label="Link to Snapping to steps">#</a></h3>
+<p>To make the slider snap instead of blend, for example to pick an atlas tile, tick <strong>Snap to</strong> and set the number of <strong>steps</strong> (2 to 32, 5 at first). It snaps to that many evenly spaced values, each the value the blending slider has there. To blend again, clear <strong>Snap to</strong>. A snapping slider you built reads back as one.</p>
+<p>Everyone sees the same step: Build gives each step a band of the parameter that starts halfway between two of the values VRChat sends over the network, makes the synced parameter only as wide as it needs (5 bits for 5 steps, 8 at most) and turns off smoothing for remote players.</p>
+<h3 id="import-from-clip">Import from clip <a class="anc" href="#import-from-clip" aria-label="Link to Import from clip">#</a></h3>
+<p><strong>Import from clip…</strong> in a slider action's <strong>⋯</strong> menu picks an animation clip and samples it once at each point: a point at t% reads the clip at t% of its length. Each of the clip's curves sets the values of the action that animates the same thing; a clip with one curve goes into that row's own action; any other curve becomes a new action. It asks first, and it's a change like any other. Curves that swap materials or textures can't be sampled.</p>
+<h2 id="rules">Rules <a class="anc" href="#rules" aria-label="Link to Rules">#</a></h2>
+<p>Rules on a toggle or button change other controls when it turns on or off. They sit under its actions, one line each: &quot;Rule [When on] set [parameter] to [value] Local only&quot;. <strong>+ Rule</strong> adds one; <strong>⋯</strong> at the end of its line, or right-clicking it, has <strong>Remove</strong>.</p>
+<ul><li><strong>When on</strong> or <strong>When off:</strong> when it fires.</li><li><strong>set:</strong> the parameter of the toggle, slider or group to change. Not a puppet.</li><li><strong>to:</strong> 0 or 1 for a toggle, 0 to 1 for a slider, or the option number for a group (0 = none).</li><li><strong>Local only:</strong> it fires only on your own client.</li></ul>
+<p>Rules fire only when the toggle changes, not when the avatar loads.</p>
+      <nav class="pn" aria-label="Previous and next page">
+        <a href="toggles"><small>Previous</small><b>← Toggles</b></a>
+        <a class="nx" href="poiyomi"><small>Next</small><b>Poiyomi →</b></a>
+      </nav>
+    </main>
+    <aside class="rail" aria-label="On this page">
+      <h4>On this page</h4>
+      <div class="toc">
+        <span class="bead" aria-hidden="true"></span>
+        <a href="#action-types">Action types</a>
+        <a href="#action-fields">Action fields</a>
+        <a href="#slider-points">Slider points</a>
+        <a href="#rules">Rules</a>
+      </div>
+    </aside>
+  </div>
+</div>
+</body>
+</html>

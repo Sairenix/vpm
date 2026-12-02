@@ -1,0 +1,131 @@
+<!--
+  Roadmap image. To change a step's status, find its <g id="step-N"> below and change
+  the href of the <use> element inside it to one of:
+    #status-done      filled marker with a check + "Done" badge
+    #status-progress  glowing half-filled marker + "In progress" badge
+    #status-planned   outline marker + "Planned" badge
+  Nothing else needs to change. Also update the status words in the README image alt text
+  and in the aria-label on the <svg> element.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="280" viewBox="0 0 1340 280" role="img" aria-label="Roadmap: 1 Builder core (done), 2 Poiyomi properties (done), 3 UV tile discard (done), 4 Groups, rules, gestures, blendshapes (done), 5 Editor window (done), 6 Import setup (done), 7 Setup Sync and presets (done), 8 Organizer and upload check (done), 9 VRCFury output (done), 10 Releases (done)">
+  <defs>
+    <!-- Star River: night navy, indigo, lavender glow, periwinkle, deep navy -->
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#091131"/>
+      <stop offset="0.3" stop-color="#2C2C84"/>
+      <stop offset="0.5" stop-color="#7369C4"/>
+      <stop offset="0.64" stop-color="#3B4895"/>
+      <stop offset="1" stop-color="#091741"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0.4" stop-color="#ACA0E5" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#ACA0E5" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- markers, centred on 0,0 -->
+    <g id="marker-done">
+      <circle r="14" fill="#ACA0E5" stroke="#091131" stroke-width="3"/>
+      <path d="M-6 0 L-1.5 4.5 L6.5 -4.5" fill="none" stroke="#091131" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="marker-progress">
+      <circle r="28" fill="url(#glow)"/>
+      <circle r="14" fill="#0F1742" stroke="#ACA0E5" stroke-width="3"/>
+      <path d="M0 -12.5 A12.5 12.5 0 0 1 0 12.5 Z" fill="#ACA0E5"/>
+    </g>
+    <g id="marker-planned">
+      <circle r="14" fill="#0F1742" stroke="#9AA6E8" stroke-width="2.5"/>
+    </g>
+
+    <!-- marker on the line (y 140) + status badge below it -->
+    <g id="status-done">
+      <use href="#marker-done" y="140"/>
+      <rect x="-32" y="174" width="64" height="24" rx="12" fill="#ACA0E5"/>
+      <text y="191" fill="#091131" font-size="13" font-weight="700" text-anchor="middle">Done</text>
+    </g>
+    <g id="status-progress">
+      <use href="#marker-progress" y="140"/>
+      <rect x="-48" y="174" width="96" height="24" rx="12" fill="#2C2C84" stroke="#ACA0E5" stroke-width="1.5"/>
+      <text y="191" fill="#F3F1FF" font-size="13" font-weight="700" text-anchor="middle">In progress</text>
+    </g>
+    <g id="status-planned">
+      <use href="#marker-planned" y="140"/>
+      <rect x="-38" y="174" width="76" height="24" rx="12" fill="#0F1742" stroke="#9AA6E8" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <text y="191" fill="#C9C3EE" font-size="13" font-weight="700" text-anchor="middle">Planned</text>
+    </g>
+  </defs>
+
+  <rect width="1340" height="280" rx="20" fill="url(#bg)"/>
+  <g font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif">
+    <text x="40" y="56" fill="#F3F1FF" font-size="22" font-weight="700">Roadmap</text>
+
+    <!-- legend -->
+    <g font-size="13" fill="#C9C3EE">
+      <use href="#marker-done" transform="translate(982 51) scale(0.6)"/>
+      <text x="998" y="56">Done</text>
+      <use href="#marker-progress" transform="translate(1072 51) scale(0.6)"/>
+      <text x="1088" y="56">In progress</text>
+      <use href="#marker-planned" transform="translate(1192 51) scale(0.6)"/>
+      <text x="1208" y="56">Planned</text>
+    </g>
+
+    <!-- connecting line -->
+    <line x1="85" y1="140" x2="1255" y2="140" stroke="#C9C3EE" stroke-opacity="0.6" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- steps: one group per step, 130px apart -->
+    <g text-anchor="middle" font-size="14" font-weight="600" fill="#E9E6FA">
+      <g id="step-1" transform="translate(85 0)">
+        <use href="#status-done"/>
+        <text y="104" fill="#C9C3EE" font-size="12">1</text>
+        <text y="228">Builder core</text>
+      </g>
+      <g id="step-2" transform="translate(215 0)">
+        <use href="#status-done"/>
+        <text y="104" fill="#C9C3EE" font-size="12">2</text>
+        <text y="228">Poiyomi properties</text>
+      </g>
+      <g id="step-3" transform="translate(345 0)">
+        <use href="#status-done"/>
+        <text y="104" fill="#C9C3EE" font-size="12">3</text>
+        <text y="228">UV tile discard</text>
+      </g>
+      <g id="step-4" transform="translate(475 0)">
+        <use href="#status-done"/>
+        <text y="104" fill="#C9C3EE" font-size="12">4</text>
+        <text y="228">Groups, rules,</text>
+        <text y="248">gestures, blendshapes</text>
+      </g>
+      <g id="step-5" transform="translate(605 0)">
+        <use href="#status-done"/>
+        <text y="104" fill="#C9C3EE" font-size="12">5</text>
+        <text y="228">Editor window</text>
+      </g>
+      <g id="step-6" transform="translate(735 0)">
+        <use href="#status-done"/>
+        <text y="104" fill="#C9C3EE" font-size="12">6</text>
+        <text y="228">Import setup</text>
+      </g>
+      <g id="step-7" transform="translate(865 0)">
+        <use href="#status-done"/>
+        <text y="104" fill="#C9C3EE" font-size="12">7</text>
+        <text y="228">Setup Sync</text>
+        <text y="248">and presets</text>
+      </g>
+      <g id="step-8" transform="translate(995 0)">
+        <use href="#status-done"/>
+        <text y="104" fill="#C9C3EE" font-size="12">8</text>
+        <text y="228">Organizer and</text>
+        <text y="248">upload check</text>
+      </g>
+      <g id="step-9" transform="translate(1125 0)">
+        <use href="#status-done"/>
+        <text y="104" fill="#C9C3EE" font-size="12">9</text>
+        <text y="228">VRCFury output</text>
+      </g>
+      <g id="step-10" transform="translate(1255 0)">
+        <use href="#status-done"/>
+        <text y="104" fill="#C9C3EE" font-size="12">10</text>
+        <text y="228">Releases</text>
+      </g>
+    </g>
+  </g>
+</svg>

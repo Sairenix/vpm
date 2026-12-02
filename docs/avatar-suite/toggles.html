@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Toggles · Avatar Suite manual</title>
+<meta name="description" content="The Toggles tab shows the avatar's menu as a tree, read from the avatar's own FX controller, expression menu and expression parameters.">
+<link rel="canonical" href="https://sairenix.github.io/vpm/docs/avatar-suite/toggles">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sai's VRChat tools">
+<meta property="og:title" content="Toggles · Avatar Suite manual">
+<meta property="og:description" content="The Toggles tab shows the avatar's menu as a tree, read from the avatar's own FX controller, expression menu and expression parameters.">
+<meta property="og:url" content="https://sairenix.github.io/vpm/docs/avatar-suite/toggles">
+<meta property="og:image" content="https://sairenix.github.io/vpm/docs/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Avatar Suite: Unity editor tools for VRChat avatars">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2C2C84">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230C1022'/%3E%3Cpath d='M16 6 L18 14 L26 16 L18 18 L16 26 L14 18 L6 16 L14 14 Z' fill='%23B6A9F2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="../assets/docs.css?v=c18340d1">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../assets/docs.js?v=c18340d1" defer></script>
+</head>
+<body class="doc" data-search="search.json">
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="./"><img src="../assets/toggle.png" alt=""><b>Avatar Suite</b><span>manual</span></a>
+    <button class="search" type="button" data-open-search><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>Search the manual<span class="kbd">Ctrl K</span></button>
+    <nav class="links" aria-label="Site">
+      <a href="changelog">Changelog</a>
+      <a href="../../">Package listing</a>
+    </nav>
+  </header>
+  <div class="cols">
+    <button class="navbtn" type="button" aria-expanded="false" aria-controls="side"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>Contents<span>Toggles</span></button>
+    <aside class="side" id="side" aria-label="Manual">
+      <div><h4>Start</h4><div class="nav">
+        <a href="overview"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 11v6M12 7h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>What is Avatar Suite?</a>
+        <a href="getting-started"><img src="../assets/tab-home.png" alt="">Getting started</a>
+        <a href="first-avatar"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h5v-5h5V8h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Your first avatar</a>
+      </div></div>
+      <div><h4>Working on the avatar</h4><div class="nav">
+        <a class="on" aria-current="page" href="toggles"><img src="../assets/tab-toggles.png" alt="">Toggles</a>
+        <a class="sub" href="toggle-actions">Toggle actions</a>
+        <a href="poiyomi"><img src="../assets/tab-poiyomi.png" alt="">Poiyomi</a>
+        <a href="materials"><img src="../assets/tab-materials.png" alt="">Material looks</a>
+        <a href="outfits"><img src="../assets/tab-outfits.png" alt="">Outfits</a>
+      </div></div>
+      <div><h4>Checking it</h4><div class="nav">
+        <a href="validator"><img src="../assets/tab-validator.png" alt="">Validator</a>
+        <a href="performance"><img src="../assets/tab-performance.png" alt="">Performance</a>
+      </div></div>
+      <div><h4>Project</h4><div class="nav">
+        <a href="organizer"><img src="../assets/tab-organizer.png" alt="">Organizer</a>
+        <a href="imports"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Imports and folders</a>
+        <a href="settings"><img src="../assets/tab-settings.png" alt="">Settings</a>
+      </div></div>
+      <div><h4>More</h4><div class="nav">
+        <a href="editor-tools"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16M5 8h6M5 14h6M5 20h6M15 8h4M15 14h4M15 20h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Editor tools</a>
+        <a href="output"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>What Build writes</a>
+        <a href="development"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M3 6h.01M3 12h.01M3 18h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Development</a>
+      </div></div>
+    </aside>
+    <main class="main">
+      <div class="crumb"><a href="../">Docs</a><span aria-hidden="true">/</span><a href="./">Avatar Suite</a><span aria-hidden="true">/</span><span>Working on the avatar</span><span aria-hidden="true">/</span><span>Toggles</span></div>
+      <h1>Toggles</h1>
+      <span class="where"><img src="../assets/tab-toggles.png" alt="">In the window: <b>Toggles</b> tab</span>
+<p>The Toggles tab shows the avatar's menu as a tree, read from the avatar's own FX controller, expression menu and expression parameters. Toggles you made by hand or with other tools show up and edit like any other. What you change waits as a change until you build; nothing is stored on the avatar.</p>
+<ol><li>Click <strong>+ Add</strong> at the top of the tree and pick <strong>Toggle</strong>.</li><li>On the right, type the name.</li><li>Under <strong>What it does</strong>, click <strong>+ Action</strong> for each thing the toggle changes.</li><li>In the top bar, click <strong>Build · 1 change</strong>.</li></ol>
+<p><img src="images/window-menu.png" alt="The Toggles tab: the menu tree on the left, and the selected toggle's header, status line, actions and Details on the right" loading="lazy"></p>
+<h2 id="the-menu-tree">The menu tree <a class="anc" href="#the-menu-tree" aria-label="Link to The menu tree">#</a></h2>
+<p>The tree starts at the <strong>Root</strong> row, with the avatar's submenus and their entries under it. Each entry has an icon for its kind, such as a switch for a toggle, a dial for a slider, a tag for a label and a gear for a <a href="#what-cant-be-edited">Custom</a> entry. A chip shows a <a href="#changes-wait-until-you-build">change not built yet</a>: <strong>New</strong>, <strong>Edited</strong> or <strong>Removed</strong>.</p>
+<ul><li><strong>Page count:</strong> a menu page holds 8 entries. The <strong>Root</strong> row and each submenu show how full they are, &quot;6 of 8&quot;, in amber when full, and &quot;12 · 2 pages&quot; past a page, where the rest continue in a <code>More</code> submenu. The tree's <strong>Menu</strong> header shows the total number of pages when there's more than one.</li><li><strong>Signs:</strong> a toggle with a problem shows a small warning or error sign; hover it for the counts. A toggle on a <a href="#blend-tree-or-layer">layer of its own</a> shows a gray layer sign, and a <a href="#what-cant-be-edited">Custom</a> one a lock.</li><li><strong>Folding:</strong> to fold or unfold a submenu, click its caret or double-click it. The tab remembers which submenus are folded, per avatar.</li><li><strong>Moving:</strong> select an entry and click <strong>▲</strong> or <strong>▼</strong> at the end of its row to move it in its menu.</li><li><strong>Right-click:</strong> a toggle's row has the same list as its <a href="#editing-a-toggle">header's ⋯</a>, plus <strong>Move to</strong>. A submenu's row has <strong>Add here…</strong> and <strong>Fold</strong> or <strong>Unfold</strong>.</li><li><strong>Delete:</strong> with the tree focused, press <strong>Delete</strong> to remove the selected toggle.</li></ul>
+<p>A toggle or slider that is still in the FX controller and the expression parameters but has no menu entry (for example, you deleted the entry by hand) shows under <strong>Not in the menu</strong> at the bottom of the tree. Edit or remove it like any other, or pick a menu in its header to put it back in the menu.</p>
+<h2 id="adding">Adding <a class="anc" href="#adding" aria-label="Link to Adding">#</a></h2>
+<p><strong>+ Add</strong> in the tree's <strong>Menu</strong> header opens a list, each entry with a short line saying what it is: <strong>Toggle</strong>, <strong>Slider</strong>, <strong>Exclusive group</strong>, <strong>Puppet</strong>, <strong>Button</strong>, <strong>Menu value</strong>, <strong>Label</strong>, then <strong>Submenu</strong>. It adds to the root menu. To add into a submenu, point at its row and click the <strong>+</strong> at the end of it, or right-click it and click <strong>Add here…</strong>. The new entry is marked <strong>New</strong> and selected.</p>
+<p>With nothing selected, the editor shows a drop zone and <strong>+ Add</strong>. Drag objects from the Hierarchy onto the drop zone to make a toggle for each, named after the object: hidden when off, shown when on, and on by default if the object is shown now.</p>
+<p>A new submenu is a change like any other: name it, format it and give it an icon before you build. Build creates it, empty or with what you put in it.</p>
+<p>New toggles, buttons and groups get the parameter <code>T/{Name}</code>, and sliders and puppets <code>C/{Name}</code>. While a toggle is new, its parameter follows its name. To pick another parameter name while a toggle is new:</p>
+<ol><li>Open <strong>Details</strong>.</li><li>In <strong>Parameter</strong>, type the name and press Enter. For a puppet, type the start of its axes' names (<code>{name}/X</code>).</li></ol>
+<p>A name VRChat sets (such as <code>AFK</code>), another toggle uses, or the avatar's expression parameters or FX controller already have isn't used; a line under the field says which. Menu values and rules that set the toggle follow the new name. Once built, the parameter stays.</p>
+<h3 id="global-brightness-controls">Global brightness controls <a class="anc" href="#global-brightness-controls" aria-label="Link to Global brightness controls">#</a></h3>
+<p><strong>+ Add → Global brightness controls</strong> (root menu only) adds sliders for every Poiyomi material on the avatar, in a <code>Settings</code> submenu, as changes not built yet:</p>
+<div class="tbl"><table><thead><tr><th>Slider</th><th>Parameter</th><th>Property</th><th>Values</th></tr></thead><tbody><tr><td><strong>Brightness</strong></td><td><code>C/Brightness</code></td><td><code>_PPBrightness</code></td><td>0, 1 and 2 at 0%, 50% and 100%; starts at 50%</td></tr><tr><td><strong>Min Brightness</strong></td><td><code>C/Min Brightness</code></td><td><code>_LightingMinLightBrightness</code></td><td>0.005 to 0.2</td></tr><tr><td><strong>Grayscale</strong></td><td><code>C/Grayscale</code></td><td><code>_LightingMonochromatic</code></td><td>0 to 1</td></tr></tbody></table></div>
+<p>A control the avatar already has a slider for (one of its own that sets the same property counts) is left out, and the entry says which are there already; once all are there it reads <strong>Already on this avatar</strong>. They come together: discarding a new one discards the others. Build marks their properties Animated, and turns on Post Processing for Brightness, on the unlocked materials they reach; a locked material gets a warning.</p>
+<p>They're the same for every material, so their status line reads <strong>Global</strong> and only their place in the menu changes. If the avatar gets a new Poiyomi material later, a warning offers to add it.</p>
+<h2 id="changes-wait-until-you-build">Changes wait until you build <a class="anc" href="#changes-wait-until-you-build" aria-label="Link to Changes wait until you build">#</a></h2>
+<p>Every edit is a change. <strong>Build</strong> in the top bar counts them (&quot;Build · 3 changes&quot;), and so does the status bar at the bottom of the window (&quot;3 changes not built yet&quot;). Each toggle has at most one change, however often you edit it.</p>
+<ul><li><strong>New:</strong> added, not built yet.</li><li><strong>Edited:</strong> changed, moved, or <a href="#blend-tree-or-layer">converting to the blend tree</a>.</li><li><strong>Removed</strong> (amber): its animations, menu entry and parameter go when you build. Click <strong>Keep</strong> to take it back.</li></ul>
+<p>The selected toggle's status line, under its name, says the same: the chip, what changed (&quot;Renamed, values changed&quot;), and <strong>Discard</strong> or <strong>Keep</strong> on the right.</p>
+<p>Click the <strong>▾</strong> next to Build, or &quot;3 changes not built yet&quot; in the status bar, for the list: each change with its chip, its name (click it to open the toggle), what it does and <strong>Discard</strong> (<strong>Keep</strong> for a removal). <strong>Discard all</strong> asks before it throws everything away. To try the changes before you build, click <strong>Preview</strong> in the top bar; see <a href="getting-started#previewing-in-play-mode">Previewing in Play mode</a>.</p>
+<p>Changes are kept for you, per avatar, in the project's <code>UserSettings</code> folder, outside Git. They survive restarting Unity. Every copy of one prefab shares them, because they share its FX, menu and parameters.</p>
+<h3 id="changes-made-by-hand">Changes made by hand <a class="anc" href="#changes-made-by-hand" aria-label="Link to Changes made by hand">#</a></h3>
+<p>You can still edit the FX controller, clips and menu in Unity. Avatar Suite reads them fresh, so a toggle you haven't changed in Avatar Suite just shows the hand edit.</p>
+<p>If you edit or remove a toggle in Avatar Suite and then change it by hand before you build, Build would write over the hand edit. Instead, the toggle gets an error (&quot;Hat was changed by hand in Unity after you edited it in Avatar Suite&quot;) and Build stops until you pick one, in the toggle's status line or the <a href="validator">Validator</a>:</p>
+<ul><li><strong>Keep hand edit</strong> discards the Avatar Suite change. The toggle stays as it is in Unity.</li><li><strong>Keep Avatar Suite edit</strong> keeps your change, and Build writes it over the hand edit.</li></ul>
+<p>A toggle that was only moved in the menu doesn't count: Build moves it as it is.</p>
+<h3 id="undoing-an-edit">Undoing an edit <a class="anc" href="#undoing-an-edit" aria-label="Link to Undoing an edit">#</a></h3>
+<p>To undo the last edit, press <strong>Ctrl+Z</strong> (<strong>Cmd+Z</strong> on macOS) or click <strong>Edit → Undo Avatar Suite edit</strong>. Each edit is one step, including <strong>Discard</strong> and <strong>Discard all</strong>. To redo it, press <strong>Ctrl+Y</strong> (<strong>Cmd+Shift+Z</strong> on macOS).</p>
+<p>Edits that were built can't be undone one by one. Ctrl+Z right after a build undoes the whole build instead, and its edits don't come back to the list.</p>
+<h2 id="building">Building <a class="anc" href="#building" aria-label="Link to Building">#</a></h2>
+<p><strong>Build · N changes</strong> in the top bar writes the changes into the avatar's own FX controller, menu and parameters, then clears the list. With no changes waiting, <strong>Build</strong> only checks the avatar.</p>
+<p>After a build, the button reads <strong>Built ✓</strong> until your next edit, and the status bar says how many changes were built and when (&quot;Built 3 changes · 14:02&quot;), with the build's warnings, <strong>Test in Play mode</strong> and <strong>×</strong>. Click that line for what was written and the build's notes. If something would stop the build, the status bar says so in red and nothing is written; click the error count to see the errors.</p>
+<p>After a build, the changes are part of the avatar: you, or other tools, can edit them by hand. For the files, layers and parameters Build writes, see <a href="output">What Build writes</a>.</p>
+<h3 id="building-from-unitys-menus">Building from Unity's menus <a class="anc" href="#building-from-unitys-menus" aria-label="Link to Building from Unity's menus">#</a></h3>
+<p>To build without opening the window first, do one of the following:</p>
+<ul><li>Select the avatar, or any object in it, and open <strong>Tools → Avatar Suite → Build Selected Avatar</strong>.</li><li>In the avatar's Inspector, open the Avatar Descriptor's <strong>⋮</strong> menu and click <strong>Avatar Suite: Build</strong>.</li></ul>
+<p>Both open the window on the avatar and click <strong>Build</strong> for you, with the same questions, summary and errors. They work on avatars in the open scenes. To build the outfit prefabs, use <strong>Tools → Avatar Suite → Build All Outfits</strong>; see <a href="outfits#building-every-outfit">Building every outfit</a>.</p>
+<h2 id="editing-a-toggle">Editing a toggle <a class="anc" href="#editing-a-toggle" aria-label="Link to Editing a toggle">#</a></h2>
+<p>Select it in the tree. The editor has, from the top:</p>
+<ul><li><strong>Header:</strong> its kind and where it is in the menu, &quot;Toggle in [Clothing ▾]&quot;. Pick another menu there to move it. <strong>Remove</strong> is at the right, and <strong>⋯</strong> next to it has <strong>Duplicate</strong>, <strong>Discard</strong> (<strong>Discard changes</strong> on an edited toggle, <strong>Keep</strong> on a removed one) and <strong>Remove</strong>. Right-click the header for the same list, plus <strong>Move to</strong>.</li><li><strong>Icon and name:</strong> see <a href="#names-and-icons">Names and icons</a>.</li><li><strong>Status line:</strong> its change and <strong>Discard</strong> or <strong>Keep</strong>, or why it's read only, and how many errors and warnings it has.</li><li><strong>What it does:</strong> one row per thing it changes (see <a href="toggle-actions">Toggle actions</a>), then its <a href="toggle-actions#rules">rules</a> for toggles and buttons. <strong>+ Action</strong> and <strong>+ Rule</strong> add them. A slider has <strong>Values at [n] points</strong> and <strong>Snap to [n] steps</strong> above its rows (see <a href="toggle-actions#slider-points">Slider points</a>).</li><li><strong>Details</strong>, folded until you open it (it stays open until you close it): the <strong>Parameter</strong> with its type and synced bits (&quot;Bool · 1 bit&quot;), <strong>Sync</strong> (<strong>Saved</strong>, <strong>Synced</strong>, and <strong>On by default</strong> for a toggle; buttons start off and aren't saved), a <strong>Default</strong> value for a slider, <strong>Lives in</strong> (where it is in the FX), and for a toggle on its own layer, a <strong>Layer</strong> line (see <a href="#blend-tree-or-layer">Blend tree or layer</a>).</li></ul>
+<p>The status line counts the warnings about the toggle (an object that isn't there, a property locking bakes, a rule without a target, and so on). Click the count to show or hide them, each with its fixes; the tab remembers which. Errors that stop Build always show. They're the <a href="validator#what-the-validator-checks">Validator's warnings</a> for this toggle.</p>
+<p>To remove a toggle, click <strong>Remove</strong> in the header, right-click it and click <strong>Remove</strong>, or select it and press <strong>Delete</strong>. It's marked <strong>Removed</strong> until you build; <strong>Keep</strong> or <strong>Ctrl+Z</strong> takes it back.</p>
+<p>To copy a toggle, click <strong>⋯ → Duplicate</strong>, or right-click it and click <strong>Duplicate</strong>. The copy is new, right after it in the menu, with the same actions and settings, a number after its name and a parameter of its own. A menu value's copy sets the same toggle.</p>
+<p>A toggle from another avatar's menu, in an FX controller the two share, says <strong>From {avatar}</strong> in its status line: changes to it apply to both. See <a href="#avatars-that-share-an-fx-controller">Avatars that share an FX controller</a>.</p>
+<h2 id="names-and-icons">Names and icons <a class="anc" href="#names-and-icons" aria-label="Link to Names and icons">#</a></h2>
+<p>The top of the editor shows what appears in VRChat's menu: the icon, the name and its formatting.</p>
+<p>The name field holds the name as the menu stores it, with TextMeshPro tags for formatting. The chip next to it shows the name as VRChat's menu will. While the name field has focus, the format bar shows under it. Select part of the name and click <strong>B</strong>, <strong>I</strong>, <strong>U</strong> or <strong>S</strong> to make it bold, italic, underlined or struck through; with nothing selected the buttons format the whole name, or take a format off the whole name. <strong>Color</strong> opens Unity's color picker, with hexadecimal; <strong>No color</strong> takes colors out, and <strong>Clear formatting</strong> takes out every tag. Tags you type yourself work too. VRChat's menu doesn't show some tags, such as <code>&lt;size&gt;</code>; a line under the name lists them.</p>
+<p>Click the icon square to pick a texture in Unity's asset picker, or drop a texture onto it. Right-click it to clear the icon. Both are changes like any other.</p>
+<p>Menu icons show tiny in VRChat, so Avatar Suite keeps them at 256×256 or smaller (by the size the texture is imported at); a bigger one only adds download size. A bigger icon blocks Build: the status line (&quot;Icon is 1024×1024. Use 256×256 or smaller.&quot;) and the Validator say so, and <strong>Set import size to 256 (applies now)</strong> sets the texture's <strong>Max Size</strong> to 256 straight away, without waiting for Build.</p>
+<h2 id="submenus">Submenus <a class="anc" href="#submenus" aria-label="Link to Submenus">#</a></h2>
+<p>Click a submenu in the tree to select it. Its editor has the same name, format and icon as a toggle; its header says where it is and how many entries it has (&quot;Submenu in [Root menu ▾] · 3 entries&quot;). Renaming it or changing its icon is a change; until you build, the menu pickers keep its old name. Renaming a new submenu takes what you added to it along. A new, empty submenu has <strong>⋯ → Remove</strong>.</p>
+<p>To move a submenu in its menu, select it and click <strong>▲</strong> or <strong>▼</strong> at the end of its row. To move it into another menu, pick the menu in its header. What's in it moves with it; until you build, the menu pickers keep the old path. An exclusive group in a submenu of its own moves the same way. When you rename the group or pick another menu for it, its submenu goes along with the options in it.</p>
+<p><strong>Details → Parameter while open</strong> sets a parameter while the submenu is open, for example to show a preview of what's inside: type the parameter and the value it's set to, or leave it empty for none. A name the avatar doesn't have yet becomes a parameter that isn't saved or synced. The value has to fit the parameter: 0 or 1 for a Bool, a whole number from 0 to 255 for an Int, -1 to 1 for a Float.</p>
+<h2 id="labels">Labels <a class="anc" href="#labels" aria-label="Link to Labels">#</a></h2>
+<p>A menu entry without a parameter, such as a heading or a line, is a <strong>Label</strong> (a tag icon). It only shows in the menu: rename it, format it, give it an icon, move it or remove it, like a toggle's name. Its name can be empty, for a gap. Build changes only its name and icon, so it keeps the type it had. A new label is a button that does nothing.</p>
+<h2 id="exclusive-groups">Exclusive groups <a class="anc" href="#exclusive-groups" aria-label="Link to Exclusive groups">#</a></h2>
+<p>An exclusive group turns on one of its options at a time, with one Int parameter. Under <strong>What it does</strong>, each option is one row: its icon, its name, <strong>Default</strong> on the one the avatar starts with, and what it does in a few words.</p>
+<ul><li><strong>Actions:</strong> click an option's caret to see its actions, each with a value <strong>On</strong> (with this option) and <strong>Off</strong> (with no option), and <strong>+ Action</strong>.</li><li><strong>Icons:</strong> click an option's icon square to pick a texture, drop one on it, or right-click it to clear it.</li><li><strong>Order:</strong> <strong>▲</strong> and <strong>▼</strong> on an option's row move it in the menu. The option keeps its parameter value, so saved values, menu values and rules still pick the same option.</li><li><strong>Adding and removing:</strong> <strong>+ Option</strong> adds one. <strong>⋯</strong> on an option's row, or right-clicking it, has <strong>Move up</strong>, <strong>Move down</strong> and <strong>Remove</strong>.</li><li><strong>Default option:</strong> in <strong>Details</strong>, picks the option the avatar starts with.</li><li><strong>Off state:</strong> in <strong>Details</strong>, <strong>Off is an option</strong> lets parameter 0 turn every option off. <strong>Always one option on</strong> makes 0 show the default option instead, so one is always on; an action's off value is then <strong>Others</strong>, the value while another option is on.</li></ul>
+<h2 id="puppets">Puppets <a class="anc" href="#puppets" aria-label="Link to Puppets">#</a></h2>
+<p>A puppet is a stick in the menu. <strong>Two Axis</strong> blends one stick between four directions; <strong>Four Axis</strong> moves each direction on its own. Choose it in <strong>Type</strong> while the puppet is new.</p>
+<p>Under <strong>What it does</strong>, each direction is one row beside a small stick diagram: its icon, the direction, and its action's object, blend shape and value tilted all the way. Click a direction's caret for its <strong>Label</strong> in the menu and all its actions, each with a value <strong>At rest</strong> and <strong>Tilted</strong>. <strong>Saved</strong> in <strong>Details</strong> keeps where the stick was the next time you load the avatar.</p>
+<h2 id="menu-values">Menu values <a class="anc" href="#menu-values" aria-label="Link to Menu values">#</a></h2>
+<p>A menu value is a menu entry that sets another toggle: an exclusive group to one of its options, a slider to a value, or a toggle on.</p>
+<ol><li>Click <strong>+ Add</strong> and pick <strong>Menu value</strong>.</li><li>After <strong>Sets</strong>, pick the toggle, slider or exclusive group.</li><li>After <strong>to</strong>, pick the value: an option for a group, a percentage for a slider. A toggle is set to on.</li><li>In <strong>Behaves as</strong>, pick <strong>Button</strong> (sets it while held, then puts it back) or <strong>Toggle</strong> (sets it until clicked again).</li></ol>
+<p>A menu value has no animation or parameter of its own: the control it sets does the work.</p>
+<h2 id="hand-gestures">Hand gestures <a class="anc" href="#hand-gestures" aria-label="Link to Hand gestures">#</a></h2>
+<p>Hand gestures play a clip while you hold a hand gesture in VRChat. Each hand has its own layer in the FX controller, after the toggle layers, so a gesture wins over a toggle that sets the same blendshape.</p>
+<ol><li>Click <strong>+ Add</strong> at the top of the tree and pick <strong>Hand gestures</strong>. It shows under <strong>Not in the menu</strong> as <strong>Hand gestures</strong>.</li><li>Under <strong>Hand</strong>, pick <strong>Left</strong> or <strong>Right</strong>.</li><li>For each gesture (<strong>Neutral</strong>, <strong>Fist</strong>, <strong>Open hand</strong>, <strong>Point</strong>, <strong>Victory</strong>, <strong>Rock and roll</strong>, <strong>Hand gun</strong>, <strong>Thumbs up</strong>), pick a clip, or <strong>Nothing</strong>. <strong>Other clip…</strong> opens Unity's asset picker.</li><li>Optional: in <strong>Disable while</strong>, pick a parameter. While it's on, gestures play nothing, for example during an emote (<code>VRCEmote</code>) or while you're AFK.</li><li>Optional: change <strong>Blend time (s)</strong>, the seconds between one gesture and the next (0.1 by default, up to 1).</li><li>Click <strong>Build</strong>.</li></ol>
+<p><strong>Disable while</strong> and <strong>Blend time</strong> apply to both hands. <strong>+ Add → Hand gestures</strong> reads <strong>Already on this avatar</strong> once both hands have a layer. If only one hand has one, <strong>+ Add → Hand gestures</strong>, or <strong>Add the left hand</strong> (or right) under <strong>Hand</strong>, adds the other. To remove both layers, click <strong>⋯ → Remove</strong> in the header.</p>
+<p>An avatar's own gesture layers (a layer that reads <code>GestureLeft</code> or <code>GestureRight</code>) show here too, and you edit them the same way: Build writes the layer again where it is, with its name, weight and mask, and its states keep their Write Defaults setting, and a gesture that plays by the trigger (<code>GestureLeftWeight</code>, as in VRChat's own hand layers) still does. It doesn't add a second layer. A gesture layer with sub-state machines, exit times, behaviors, a blend tree, other motion time or more than one parameter besides the hand is shown but can't be edited; the status line says why.</p>
+<p>New toggle layers (rules, colors) go before the gesture layers when those are the last layers in the FX.</p>
+<h2 id="what-cant-be-edited">What can't be edited <a class="anc" href="#what-cant-be-edited" aria-label="Link to What can't be edited">#</a></h2>
+<p>Some controls show what they do, but can't be edited here. Their status line says <strong>Read only</strong>; hover the line for why. <strong>Open in Animator</strong> opens the avatar's FX controller.</p>
+<ul><li><strong>Custom:</strong> something Avatar Suite can't read as actions, for example an animation that plays over time, exit-time transitions or a material swap. It shows a lock in the tree; hover the row to see why. Change it in the Animator; Build leaves it as it is.</li><li>A slider or puppet in a layer of states, or a toggle that shares a blend tree with other toggles.</li><li>A gesture layer Avatar Suite can't write back the same way (see <a href="#hand-gestures">Hand gestures</a>).</li></ul>
+<h2 id="blend-tree-or-layer">Blend tree or layer <a class="anc" href="#blend-tree-or-layer" aria-label="Link to Blend tree or layer">#</a></h2>
+<p>Build writes toggles into one blend tree, because layers are the biggest cause of animator lag in VRChat. A toggle that has a layer of its own shows a small, gray layer sign in the tree (hover it for the layer's name). The <strong>Layer</strong> line under <strong>Details</strong> in its editor says whether it could be in the blend tree (hover it for more), and which other toggle's layer sets the same color.</p>
+<p>To move it, click <strong>Convert to blend tree</strong> on that line. It's a change like any other: when you build, the layer goes and the toggle joins the Avatar Suite blend tree with the same values and parameter. <strong>Keep as layer</strong> takes the change back.</p>
+<p>The first time you open an avatar with such layers, a banner over the tree offers to convert your toggles: <strong>Convert N</strong> adds one change per layer, <strong>Not now</strong> hides the banner for that avatar. Later, the <a href="validator#information">Validator</a> lists them.</p>
+<p>A layer at a weight other than 1 isn't offered, because in the blend tree it would play at full strength and could look different. Its <strong>Layer</strong> line says so, with a <strong>?</strong> that explains, and <strong>Convert anyway</strong> adds the change if it should play fully. After the build, a note says the toggle's On values now reach 100%; for the old look, scale them by the layer's weight.</p>
+<p>Build never removes your own layers. A layer that only reads the toggle's parameter, for example to switch states of its own, stays where it is.</p>
+<details>
+<summary>What can be converted</summary>
+<p>A toggle or button can move into the blend tree when its layer:</p>
+<ul><li>has just an off and an on state (or plays one 1D blend tree on its parameter), with no exit-time or timed animations;</li><li>has weight 1 (or you click <strong>Convert anyway</strong>), no avatar mask, and isn't additive or synced;</li><li>isn't a layer Avatar Suite made for a color (see <a href="#shared-values-and-colors">Shared values and colors</a>).</li></ul>
+<p>Its parameter drivers move to a small rules layer. In the FX controller its parameter becomes a Float, as a blend tree needs, and conditions on it in your other layers change to match (greater or less than 0.5). The expression parameter keeps its type, so saved values and sync don't change. If it was the FX controller's first layer, an empty layer named <code>Base</code> takes its place, because VRChat always plays the first layer at full weight.</p>
+</details>
+<h2 id="avatars-that-share-an-fx-controller">Avatars that share an FX controller <a class="anc" href="#avatars-that-share-an-fx-controller" aria-label="Link to Avatars that share an FX controller">#</a></h2>
+<p>Copies of an outfit often use the same FX controller, menu or parameters as another avatar. Avatar Suite builds into them anyway, so changes on one avatar change the others too. If only some of them are shared, the others can end up with menu entries their parameters don't have.</p>
+<p>A gray chip with a link mark next to the avatar picker says what the avatar shares (&quot;Shares FX, menu and parameters with 2 avatars&quot;). It counts the avatars in the open scenes, and the avatar prefabs in the folder of the avatar's prefab (and of the prefab it's a variant of), so an outfit and its copies find each other without both being in a scene. Your first change on such an avatar shows one amber line over the tab naming them, and Build asks again in its confirmation. Each time you can choose:</p>
+<ul><li><strong>Give {avatar} its own copies:</strong> a change that Build makes first. It copies the shared FX controller, menu (with its submenus) and parameters next to the avatar's prefab, as <code>{avatar} FX.controller</code>, <code>{avatar} Menu.asset</code> and <code>{avatar} Parameters.asset</code>, and points the avatar at them. The other avatars keep the originals. Clips stay shared, but Build never writes into a clip another avatar plays.</li><li><strong>Keep sharing</strong> (the line) or <strong>Build anyway</strong> (Build): build into the shared files. Tick <strong>Don't ask again</strong> before you choose to stop the line for that avatar; Build still asks.</li></ul>
+<p>Click the chip at any time for the same choice: it lists which avatars share which files, and offers <strong>Give {avatar} its own copies</strong> or <strong>Cancel</strong>. Any avatar of the set can get its own copies, the one the others were copied from too. While the copies wait for Build, the chip turns blue and reads <strong>Own copies on build</strong>; click it and choose <strong>Keep sharing</strong> to take that change back.</p>
+<p>A toggle in a shared FX controller that's in another avatar's menu, but not this one's, shows under <strong>Not in the menu</strong> as &quot;from {other avatar}&quot;.</p>
+<h2 id="shared-values-and-colors">Shared values and colors <a class="anc" href="#shared-values-and-colors" aria-label="Link to Shared values and colors">#</a></h2>
+<p>Two toggles can set the same thing. In the blend tree, numbers combine: the higher value wins, so a blendshape at 100 in one toggle and 60 in another is at 100 while both are on. An <strong>i</strong> at the end of the action's row says so.</p>
+<p>Colors can't be combined in a blend tree without mixing them. Each toggle that sets a shared color keeps its own layer (&quot;Avatar Suite: Glow&quot;), and the one lower in the FX wins while more than one is on; its <strong>Layer</strong> line names the winner. The <a href="validator#information">Validator</a> lists both as information.</p>
+      <nav class="pn" aria-label="Previous and next page">
+        <a href="first-avatar"><small>Previous</small><b>← Your first avatar</b></a>
+        <a class="nx" href="toggle-actions"><small>Next</small><b>Toggle actions →</b></a>
+      </nav>
+    </main>
+    <aside class="rail" aria-label="On this page">
+      <h4>On this page</h4>
+      <div class="toc">
+        <span class="bead" aria-hidden="true"></span>
+        <a href="#the-menu-tree">The menu tree</a>
+        <a href="#adding">Adding</a>
+        <a href="#changes-wait-until-you-build">Changes wait until you build</a>
+        <a href="#building">Building</a>
+        <a href="#editing-a-toggle">Editing a toggle</a>
+        <a href="#names-and-icons">Names and icons</a>
+        <a href="#submenus">Submenus</a>
+        <a href="#labels">Labels</a>
+        <a href="#exclusive-groups">Exclusive groups</a>
+        <a href="#puppets">Puppets</a>
+        <a href="#menu-values">Menu values</a>
+        <a href="#hand-gestures">Hand gestures</a>
+        <a href="#what-cant-be-edited">What can't be edited</a>
+        <a href="#blend-tree-or-layer">Blend tree or layer</a>
+        <a href="#avatars-that-share-an-fx-controller">Avatars that share an FX controller</a>
+        <a href="#shared-values-and-colors">Shared values and colors</a>
+      </div>
+    </aside>
+  </div>
+</div>
+</body>
+</html>

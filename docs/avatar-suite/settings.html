@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Settings · Avatar Suite manual</title>
+<meta name="description" content="The Settings tab holds the project settings and the editor tools switches.">
+<link rel="canonical" href="https://sairenix.github.io/vpm/docs/avatar-suite/settings">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sai's VRChat tools">
+<meta property="og:title" content="Settings · Avatar Suite manual">
+<meta property="og:description" content="The Settings tab holds the project settings and the editor tools switches.">
+<meta property="og:url" content="https://sairenix.github.io/vpm/docs/avatar-suite/settings">
+<meta property="og:image" content="https://sairenix.github.io/vpm/docs/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Avatar Suite: Unity editor tools for VRChat avatars">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2C2C84">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230C1022'/%3E%3Cpath d='M16 6 L18 14 L26 16 L18 18 L16 26 L14 18 L6 16 L14 14 Z' fill='%23B6A9F2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="../assets/docs.css?v=c18340d1">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../assets/docs.js?v=c18340d1" defer></script>
+</head>
+<body class="doc" data-search="search.json">
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="./"><img src="../assets/toggle.png" alt=""><b>Avatar Suite</b><span>manual</span></a>
+    <button class="search" type="button" data-open-search><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>Search the manual<span class="kbd">Ctrl K</span></button>
+    <nav class="links" aria-label="Site">
+      <a href="changelog">Changelog</a>
+      <a href="../../">Package listing</a>
+    </nav>
+  </header>
+  <div class="cols">
+    <button class="navbtn" type="button" aria-expanded="false" aria-controls="side"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>Contents<span>Settings</span></button>
+    <aside class="side" id="side" aria-label="Manual">
+      <div><h4>Start</h4><div class="nav">
+        <a href="overview"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 11v6M12 7h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>What is Avatar Suite?</a>
+        <a href="getting-started"><img src="../assets/tab-home.png" alt="">Getting started</a>
+        <a href="first-avatar"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h5v-5h5V8h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Your first avatar</a>
+      </div></div>
+      <div><h4>Working on the avatar</h4><div class="nav">
+        <a href="toggles"><img src="../assets/tab-toggles.png" alt="">Toggles</a>
+        <a class="sub" href="toggle-actions">Toggle actions</a>
+        <a href="poiyomi"><img src="../assets/tab-poiyomi.png" alt="">Poiyomi</a>
+        <a href="materials"><img src="../assets/tab-materials.png" alt="">Material looks</a>
+        <a href="outfits"><img src="../assets/tab-outfits.png" alt="">Outfits</a>
+      </div></div>
+      <div><h4>Checking it</h4><div class="nav">
+        <a href="validator"><img src="../assets/tab-validator.png" alt="">Validator</a>
+        <a href="performance"><img src="../assets/tab-performance.png" alt="">Performance</a>
+      </div></div>
+      <div><h4>Project</h4><div class="nav">
+        <a href="organizer"><img src="../assets/tab-organizer.png" alt="">Organizer</a>
+        <a href="imports"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Imports and folders</a>
+        <a class="on" aria-current="page" href="settings"><img src="../assets/tab-settings.png" alt="">Settings</a>
+      </div></div>
+      <div><h4>More</h4><div class="nav">
+        <a href="editor-tools"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16M5 8h6M5 14h6M5 20h6M15 8h4M15 14h4M15 20h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Editor tools</a>
+        <a href="output"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>What Build writes</a>
+        <a href="development"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M3 6h.01M3 12h.01M3 18h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Development</a>
+      </div></div>
+    </aside>
+    <main class="main">
+      <div class="crumb"><a href="../">Docs</a><span aria-hidden="true">/</span><a href="./">Avatar Suite</a><span aria-hidden="true">/</span><span>Project</span><span aria-hidden="true">/</span><span>Settings</span></div>
+      <h1>Settings</h1>
+      <p class="lede">The Settings tab holds the project settings and the editor tools switches. Project settings are saved right away to <code class="long">ProjectSettings/<wbr>AvatarSuite.asset</code>; the editor tools switches are saved for you on this computer.</p>
+      <span class="where"><img src="../assets/tab-settings.png" alt="">In the window: <b>Settings</b> tab</span>
+<ol><li>Under <strong>Jump to</strong>, click a section, or click a section's header to open or close it.</li><li>Change the setting. There's nothing to confirm. Hover a setting to see what it does.</li><li>To go through the first setup again, click <strong>Re-Run Setup</strong>.</li></ol>
+<p><img src="images/window-settings.png" alt="The Settings tab with the Jump to links, the Editor tools switches and the Build section" loading="lazy"></p>
+<h2 id="editor-tools">Editor tools <a class="anc" href="#editor-tools" aria-label="Link to Editor tools">#</a></h2>
+<p>Switches for <a href="editor-tools">section hints, Hierarchy upgrades and Scene View Screenshot</a>, all on by default. The parts of Hierarchy upgrades (<strong>Component icons</strong>, <strong>Guide lines</strong>, <strong>Alternating rows</strong>, <strong>Avatar Suite marks</strong> and <strong>Active checkboxes</strong>) can be changed only while <strong>Hierarchy upgrades</strong> is on. While <strong>Scene View Screenshot</strong> is on, <strong>Open</strong> opens its window.</p>
+<h2 id="build">Build <a class="anc" href="#build" aria-label="Link to Build">#</a></h2>
+<p>Build writes into each avatar's own FX controller, menu and parameters. Changes not built yet are kept per avatar, outside the project. An avatar with no FX gets a new FX, menu and parameters next to its prefab. When two toggles set the same value, numbers take the higher value; colors keep a layer each, and the lower one in the FX wins. See <a href="toggles#building">Building</a>.</p>
+<p>The section shows where Build puts things. These aren't settings, so they're shown as text:</p>
+<div class="tbl"><table><thead><tr><th>Row</th><th>Value</th><th>What it means</th></tr></thead><tbody><tr><td><strong>New animations</strong></td><td><code>{Prefab folder}/Animations/</code></td><td>On and off clips for each new toggle, in an Animations folder next to the avatar's prefab</td></tr><tr><td><strong>Toggle parameters</strong></td><td><code>T/{Name}</code></td><td>Parameters of new toggles, buttons and groups</td></tr><tr><td><strong>Custom parameters</strong></td><td><code>C/{Name}</code></td><td>Parameters of new sliders and puppets</td></tr><tr><td><strong>New toggles</strong></td><td>Synced, Saved</td><td>Change them per toggle in its <strong>Details</strong></td></tr></tbody></table></div>
+<h2 id="global-controls">Global controls <a class="anc" href="#global-controls" aria-label="Link to Global controls">#</a></h2>
+<p>The section lists what the global brightness controls do. To add them to an avatar, in the Toggles tab, click <strong>+ Add → Global brightness controls</strong>; see <a href="toggles#global-brightness-controls">Global brightness controls</a>.</p>
+<div class="tbl"><table><thead><tr><th>Slider</th><th>Parameter</th><th>Property and values</th></tr></thead><tbody><tr><td><strong>Brightness</strong></td><td><code>C/Brightness</code></td><td><code>_PPBrightness</code> 0 / 1 / 2 at 0% / 50% / 100%</td></tr><tr><td><strong>Min Brightness</strong></td><td><code>C/Min Brightness</code></td><td><code>_LightingMinLightBrightness</code> 0.005 / 0.2 at 0% / 100%</td></tr><tr><td><strong>Grayscale</strong></td><td><code>C/Grayscale</code></td><td><code>_LightingMonochromatic</code> 0 / 0.5 / 1 at 0% / 50% / 100%</td></tr></tbody></table></div>
+<p>They go in a Settings submenu. Build marks their properties Animated on the unlocked materials they reach, and turns on Post Processing there, which Brightness needs.</p>
+<h2 id="folders">Folders <a class="anc" href="#folders" aria-label="Link to Folders">#</a></h2>
+<p>To pick a folder instead of typing its path, click <strong>Browse…</strong> next to the field. All folders are inside <code>Assets</code>. The shared folder and the outfits folder are inside the avatar root. See the <a href="imports#folder-layout">folder layout</a>.</p>
+<div class="tbl"><table><thead><tr><th>Setting</th><th>Default</th><th>What it's for</th></tr></thead><tbody><tr><td><strong>Avatar root</strong></td><td><code>_Avatar</code></td><td>Everything of your avatar</td></tr><tr><td><strong>Shared folder</strong></td><td><code>Base</code></td><td>The main export, shared materials and saved material looks</td></tr><tr><td><strong>Outfits folder</strong></td><td><code>Outfits</code></td><td>One folder per outfit</td></tr><tr><td><strong>Third-party root</strong></td><td><code>_ThirdParty</code></td><td>Other people's assets</td></tr><tr><td><strong>Unsorted folder</strong></td><td><code>_Unsorted</code></td><td>Loose files the organizer can't place</td></tr></tbody></table></div>
+<h2 id="imports">Imports <a class="anc" href="#imports" aria-label="Link to Imports">#</a></h2>
+<div class="tbl"><table><thead><tr><th>Setting</th><th>Default</th><th>What it does</th></tr></thead><tbody><tr><td><strong>Set up new models for VRChat</strong></td><td>On</td><td>Sets the <a href="imports#vrchat-import-settings">VRChat import settings</a> on each model the first time it's imported</td></tr><tr><td><strong>Anchor override and bounds</strong></td><td>On</td><td>Sets the <a href="imports#setting-up-an-outfit">anchor override and bounds</a> on new outfits</td></tr><tr><td><strong>Watch imports</strong></td><td>On</td><td>Offers to use a new export as the main export or set it up as an outfit</td></tr><tr><td><strong>Add new outfits to scene</strong></td><td>On</td><td>Puts new outfits into the open scene</td></tr><tr><td><strong>Outfit bone match</strong></td><td>0.8</td><td>Share of the main export's bone names an import needs to count as an outfit export</td></tr></tbody></table></div>
+<p><strong>Material remap</strong> shows the folder new outfits take materials from: a material with the same name in the shared folder's <code>Materials</code> folder is used instead of a new copy. To change it, change <strong>Shared folder</strong>.</p>
+<h2 id="organizer">Organizer <a class="anc" href="#organizer" aria-label="Link to Organizer">#</a></h2>
+<div class="tbl"><table><thead><tr><th>Setting</th><th>Default</th><th>What it does</th></tr></thead><tbody><tr><td><strong>Back up before organizing</strong></td><td>Off</td><td>Zips the project before the organizer moves anything. See <a href="organizer#backups-before-organizing">Backups</a>.</td></tr><tr><td><strong>Backups to keep</strong></td><td>3</td><td>Older backups are deleted. At least 1.</td></tr></tbody></table></div>
+<h2 id="stored-elsewhere">Stored elsewhere <a class="anc" href="#stored-elsewhere" aria-label="Link to Stored elsewhere">#</a></h2>
+<ul><li>The main export is set with <a href="imports#the-main-export">Set as Main Export</a>.</li><li>Changes not built yet are in <code class="long">UserSettings/<wbr>AvatarSuite/<wbr>Pending</code>, one file per avatar, and whether you answered an avatar's <a href="toggles#blend-tree-or-layer">convert offer</a> in <code class="long">UserSettings/<wbr>AvatarSuite/<wbr>convert-offer.json</code>.</li><li>The project's <code>UserSettings/AvatarSuite</code> folder holds per-user data: model snapshots for <a href="imports#re-export-changes">re-export changes</a>, the organizer's move log, and the previous texture settings for <a href="performance#reverting-texture-changes">Revert</a>.</li></ul>
+      <nav class="pn" aria-label="Previous and next page">
+        <a href="imports"><small>Previous</small><b>← Imports and folders</b></a>
+        <a class="nx" href="editor-tools"><small>Next</small><b>Editor tools →</b></a>
+      </nav>
+    </main>
+    <aside class="rail" aria-label="On this page">
+      <h4>On this page</h4>
+      <div class="toc">
+        <span class="bead" aria-hidden="true"></span>
+        <a href="#editor-tools">Editor tools</a>
+        <a href="#build">Build</a>
+        <a href="#global-controls">Global controls</a>
+        <a href="#folders">Folders</a>
+        <a href="#imports">Imports</a>
+        <a href="#organizer">Organizer</a>
+        <a href="#stored-elsewhere">Stored elsewhere</a>
+      </div>
+    </aside>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Your first avatar · Avatar Suite manual</title>
+<meta name="description" content="This tutorial takes one avatar from its model file to an upload.">
+<link rel="canonical" href="https://sairenix.github.io/vpm/docs/avatar-suite/first-avatar">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sai's VRChat tools">
+<meta property="og:title" content="Your first avatar · Avatar Suite manual">
+<meta property="og:description" content="This tutorial takes one avatar from its model file to an upload.">
+<meta property="og:url" content="https://sairenix.github.io/vpm/docs/avatar-suite/first-avatar">
+<meta property="og:image" content="https://sairenix.github.io/vpm/docs/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Avatar Suite: Unity editor tools for VRChat avatars">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2C2C84">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230C1022'/%3E%3Cpath d='M16 6 L18 14 L26 16 L18 18 L16 26 L14 18 L6 16 L14 14 Z' fill='%23B6A9F2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="../assets/docs.css?v=c18340d1">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../assets/docs.js?v=c18340d1" defer></script>
+</head>
+<body class="doc" data-search="search.json">
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="./"><img src="../assets/toggle.png" alt=""><b>Avatar Suite</b><span>manual</span></a>
+    <button class="search" type="button" data-open-search><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>Search the manual<span class="kbd">Ctrl K</span></button>
+    <nav class="links" aria-label="Site">
+      <a href="changelog">Changelog</a>
+      <a href="../../">Package listing</a>
+    </nav>
+  </header>
+  <div class="cols">
+    <button class="navbtn" type="button" aria-expanded="false" aria-controls="side"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>Contents<span>Your first avatar</span></button>
+    <aside class="side" id="side" aria-label="Manual">
+      <div><h4>Start</h4><div class="nav">
+        <a href="overview"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 11v6M12 7h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>What is Avatar Suite?</a>
+        <a href="getting-started"><img src="../assets/tab-home.png" alt="">Getting started</a>
+        <a class="on" aria-current="page" href="first-avatar"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h5v-5h5V8h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Your first avatar</a>
+      </div></div>
+      <div><h4>Working on the avatar</h4><div class="nav">
+        <a href="toggles"><img src="../assets/tab-toggles.png" alt="">Toggles</a>
+        <a class="sub" href="toggle-actions">Toggle actions</a>
+        <a href="poiyomi"><img src="../assets/tab-poiyomi.png" alt="">Poiyomi</a>
+        <a href="materials"><img src="../assets/tab-materials.png" alt="">Material looks</a>
+        <a href="outfits"><img src="../assets/tab-outfits.png" alt="">Outfits</a>
+      </div></div>
+      <div><h4>Checking it</h4><div class="nav">
+        <a href="validator"><img src="../assets/tab-validator.png" alt="">Validator</a>
+        <a href="performance"><img src="../assets/tab-performance.png" alt="">Performance</a>
+      </div></div>
+      <div><h4>Project</h4><div class="nav">
+        <a href="organizer"><img src="../assets/tab-organizer.png" alt="">Organizer</a>
+        <a href="imports"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Imports and folders</a>
+        <a href="settings"><img src="../assets/tab-settings.png" alt="">Settings</a>
+      </div></div>
+      <div><h4>More</h4><div class="nav">
+        <a href="editor-tools"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16M5 8h6M5 14h6M5 20h6M15 8h4M15 14h4M15 20h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Editor tools</a>
+        <a href="output"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>What Build writes</a>
+        <a href="development"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M3 6h.01M3 12h.01M3 18h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Development</a>
+      </div></div>
+    </aside>
+    <main class="main">
+      <div class="crumb"><a href="../">Docs</a><span aria-hidden="true">/</span><a href="./">Avatar Suite</a><span aria-hidden="true">/</span><span>Start</span><span aria-hidden="true">/</span><span>Your first avatar</span></div>
+      <h1>Your first avatar</h1>
+      <p class="lede">This tutorial takes one avatar from its model file to an upload. You import the model, add a toggle and a slider, put them in a submenu, try them in Play mode, check the avatar, build and upload. Each step links to the page with the details.</p>
+<p>Before you start, you need:</p>
+<ul><li>A Unity project made with the VRChat Creator Companion, with Avatar Suite added. See <a href="getting-started#install-with-the-creator-companion">Install with the Creator Companion</a>.</li><li>Your avatar as an FBX file.</li><li>Optional: <a href="poiyomi">Poiyomi</a> 11, to animate a material setting such as emission (step 6), and <a href="https://github.com/BlackStartx/VRC-Gesture-Manager">Gesture Manager</a>, to try the avatar in Play mode (step 8).</li></ul>
+<h2 id="1-import-the-model">1. Import the model <a class="anc" href="#1-import-the-model" aria-label="Link to 1. Import the model">#</a></h2>
+<ol><li>Drag the FBX into the Project window. Avatar Suite gives it the import settings VRChat needs, such as the Humanoid rig and Read/Write on. See <a href="imports#vrchat-import-settings">VRChat import settings</a>.</li><li>Avatar Suite asks whether to use the model as the main export. Click <strong>Use as main export</strong>: later exports of this avatar are then set up as outfits. See <a href="imports#the-main-export">The main export</a>.</li></ol>
+<h2 id="2-put-it-in-a-scene">2. Put it in a scene <a class="anc" href="#2-put-it-in-a-scene" aria-label="Link to 2. Put it in a scene">#</a></h2>
+<ol><li>Drag the model from the Project window into the Hierarchy.</li><li>With it selected, click <strong>Add Component</strong> in the Inspector and add <strong>VRC Avatar Descriptor</strong>.</li><li>In the descriptor, set the view position and lip sync, as VRChat's <a href="https://creators.vrchat.com/avatars/">avatar documentation</a> explains.</li><li>Save the scene.</li></ol>
+<p>Your avatar doesn't need an FX controller, expression menu or parameters yet. When you build, Avatar Suite makes them next to the model.</p>
+<h2 id="3-open-avatar-suite">3. Open Avatar Suite <a class="anc" href="#3-open-avatar-suite" aria-label="Link to 3. Open Avatar Suite">#</a></h2>
+<ol><li>Open <strong>Tools → Avatar Suite → Open Window</strong>.</li><li>The first time, a three-step setup opens. The defaults are fine; click <strong>Next</strong> twice, then <strong>Finish</strong>. See <a href="getting-started#first-setup">First setup</a>.</li><li>In the top bar, pick your avatar in <strong>Avatar</strong>.</li></ol>
+<p>The <a href="getting-started#home">Home</a> tab shows what's left to do. For a new avatar, the first step is <strong>Add a toggle</strong>.</p>
+<h2 id="4-add-a-toggle">4. Add a toggle <a class="anc" href="#4-add-a-toggle" aria-label="Link to 4. Add a toggle">#</a></h2>
+<p>A toggle turns something on or off from VRChat's menu, such as a hat.</p>
+<ol><li>In the sidebar, click <strong>Toggles</strong>.</li><li>Drag the hat from the Hierarchy onto the box on the right that reads <strong>Nothing selected</strong>.</li></ol>
+<p>Avatar Suite makes a toggle named after the object: hidden when off, shown when on. It's marked <strong>New</strong>, and the top bar reads <strong>Build · 1 change</strong>. Nothing is written to your avatar until you build, so you can try things freely; <strong>Ctrl+Z</strong> undoes an edit.</p>
+<p>To rename the toggle, type in the name field next to the icon square. To give it an icon, click the square. See <a href="toggles#names-and-icons">Names and icons</a>.</p>
+<h2 id="5-add-a-slider">5. Add a slider <a class="anc" href="#5-add-a-slider" aria-label="Link to 5. Add a slider">#</a></h2>
+<p>A slider sets a value from 0% to 100%, such as how far a blendshape goes.</p>
+<ol><li>Click <strong>+ Add</strong> at the top of the menu tree and pick <strong>Slider</strong>.</li><li>Type a name, for example <code>Smile</code>.</li><li>Under <strong>What it does</strong>, click <strong>+ Action</strong>.</li><li>Set the type to <strong>Blend shape</strong>, pick the mesh in <strong>Object</strong>, and pick the blendshape.</li><li>Set a value for each point, for example 0 at 0% and 100 at 100%.</li></ol>
+<p>See <a href="toggle-actions#slider-points">Slider points</a> for more points and snapping.</p>
+<h2 id="6-optional-animate-a-material-setting">6. Optional: animate a material setting <a class="anc" href="#6-optional-animate-a-material-setting" aria-label="Link to 6. Optional: animate a material setting">#</a></h2>
+<p>If the avatar uses Poiyomi, a toggle can also change a material setting. Here, the toggle also turns up the emission, so part of the material glows while the toggle is on.</p>
+<ol><li>Select the material. In its inspector, turn on <strong>Emission</strong>, right-click <strong>Emission Strength</strong> and choose <strong>Animated</strong>.</li><li>In Avatar Suite, click <strong>Poiyomi</strong> in the sidebar and pick the material in the list.</li><li>Tick <code>_EmissionStrength</code> and set its Off and On values, for example 0 and 1.</li><li>In <strong>Add to</strong>, pick your toggle, then click <strong>Add</strong>.</li></ol>
+<p>Poiyomi locks its materials when you upload, and only properties marked Animated keep working. See <a href="poiyomi#marking-properties-for-animation">Marking properties for animation</a>.</p>
+<h2 id="7-put-them-in-a-submenu">7. Put them in a submenu <a class="anc" href="#7-put-them-in-a-submenu" aria-label="Link to 7. Put them in a submenu">#</a></h2>
+<ol><li>Click <strong>+ Add</strong> and pick <strong>Submenu</strong>. Type a name, for example <code>Clothing</code>.</li><li>Right-click the toggle in the tree and choose <strong>Move to → Clothing</strong>.</li></ol>
+<p>A menu page holds 8 entries; the tree shows how full each one is. See <a href="toggles#the-menu-tree">The menu tree</a>.</p>
+<h2 id="8-try-it-in-play-mode">8. Try it in Play mode <a class="anc" href="#8-try-it-in-play-mode" aria-label="Link to 8. Try it in Play mode">#</a></h2>
+<ol><li>In the top bar, click <strong>Preview</strong>. Unity enters Play mode with Gesture Manager, on a copy of your avatar.</li><li>Use Gesture Manager's menu to turn the toggle on and off and move the slider.</li><li>Click <strong>Stop preview</strong>. The copy is deleted, and your changes still wait for Build.</li></ol>
+<p>See <a href="getting-started#previewing-in-play-mode">Previewing in Play mode</a>.</p>
+<h2 id="9-check-the-avatar">9. Check the avatar <a class="anc" href="#9-check-the-avatar" aria-label="Link to 9. Check the avatar">#</a></h2>
+<ol><li>In the sidebar, click <strong>Validator</strong>. Fix any errors with the buttons on their line, because errors stop a build. Read the warnings too. See <a href="validator">Validator</a>.</li><li>If the <strong>Performance</strong> tab has a badge, open it and click <strong>Fix N textures</strong>. It changes texture import settings so the avatar uses less video memory. See <a href="performance">Performance</a>.</li></ol>
+<h2 id="10-build">10. Build <a class="anc" href="#10-build" aria-label="Link to 10. Build">#</a></h2>
+<p>Click <strong>Build · N changes</strong> in the top bar. Avatar Suite writes your changes into the avatar's FX controller, menu and parameters, and the status bar says how many it built.</p>
+<p>To see what was written, click that line in the status bar. See <a href="output">What Build writes</a>.</p>
+<h2 id="11-upload">11. Upload <a class="anc" href="#11-upload" aria-label="Link to 11. Upload">#</a></h2>
+<ol><li>Open <strong>VRChat SDK → Show Control Panel</strong> and sign in.</li><li>In the <strong>Builder</strong> tab, pick your avatar and click <strong>Build and Publish</strong>.</li></ol>
+<p>Before your first upload, you can click <strong>Check full upload</strong> in the Validator. It runs VRChat's own build steps on a copy of the avatar and lists the real synced bits, parameters and layers. See <a href="validator#check-full-upload">Check full upload</a>.</p>
+<h2 id="next-steps">Next steps <a class="anc" href="#next-steps" aria-label="Link to Next steps">#</a></h2>
+<ul><li>More kinds of menu entries: <a href="toggles#exclusive-groups">exclusive groups</a>, <a href="toggles#puppets">puppets</a>, <a href="toggles#menu-values">menu values</a> and <a href="toggles#hand-gestures">hand gestures</a>.</li><li>Outfits from later exports of your avatar: <a href="outfits">Outfits</a>.</li><li>Matching lighting across materials: <a href="materials">Materials</a>.</li><li>A tidy Assets folder: <a href="organizer">Organizer</a>.</li></ul>
+      <nav class="pn" aria-label="Previous and next page">
+        <a href="getting-started"><small>Previous</small><b>← Getting started</b></a>
+        <a class="nx" href="toggles"><small>Next</small><b>Toggles →</b></a>
+      </nav>
+    </main>
+    <aside class="rail" aria-label="On this page">
+      <h4>On this page</h4>
+      <div class="toc">
+        <span class="bead" aria-hidden="true"></span>
+        <a href="#1-import-the-model">1. Import the model</a>
+        <a href="#2-put-it-in-a-scene">2. Put it in a scene</a>
+        <a href="#3-open-avatar-suite">3. Open Avatar Suite</a>
+        <a href="#4-add-a-toggle">4. Add a toggle</a>
+        <a href="#5-add-a-slider">5. Add a slider</a>
+        <a href="#6-optional-animate-a-material-setting">6. Optional: animate a material setting</a>
+        <a href="#7-put-them-in-a-submenu">7. Put them in a submenu</a>
+        <a href="#8-try-it-in-play-mode">8. Try it in Play mode</a>
+        <a href="#9-check-the-avatar">9. Check the avatar</a>
+        <a href="#10-build">10. Build</a>
+        <a href="#11-upload">11. Upload</a>
+        <a href="#next-steps">Next steps</a>
+      </div>
+    </aside>
+  </div>
+</div>
+</body>
+</html>

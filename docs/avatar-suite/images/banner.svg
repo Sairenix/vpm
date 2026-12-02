@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Avatar Suite: toggles, sliders, menus and parameters for VRChat avatars">
+  <defs>
+    <!-- Star River: night navy, indigo, lavender glow, periwinkle, deep navy -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#091131"/>
+      <stop offset="0.5" stop-color="#2C2C84"/>
+      <stop offset="0.8" stop-color="#ACA0E5"/>
+      <stop offset="0.9" stop-color="#3B4895"/>
+      <stop offset="1" stop-color="#091741"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ACA0E5"/>
+      <stop offset="1" stop-color="#7F9CF5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" rx="24" fill="url(#bg)"/>
+
+  <!-- stars -->
+  <g fill="#E9E6FA">
+    <circle cx="540" cy="38" r="1.4" opacity="0.8"/>
+    <circle cx="612" cy="72" r="1" opacity="0.6"/>
+    <circle cx="688" cy="30" r="1.6" opacity="0.9"/>
+    <circle cx="742" cy="84" r="1" opacity="0.5"/>
+    <circle cx="820" cy="44" r="1.2" opacity="0.7"/>
+    <circle cx="905" cy="24" r="1" opacity="0.6"/>
+    <circle cx="1206" cy="34" r="1.4" opacity="0.8"/>
+    <circle cx="1238" cy="92" r="1" opacity="0.6"/>
+    <circle cx="300" cy="34" r="1" opacity="0.5"/>
+    <circle cx="420" cy="58" r="1.2" opacity="0.6"/>
+    <circle cx="36" cy="40" r="1" opacity="0.5"/>
+    <path d="M960 52 L962 58 L968 60 L962 62 L960 68 L958 62 L952 60 L958 58 Z" opacity="0.85"/>
+    <path d="M640 120 L641.5 124.5 L646 126 L641.5 127.5 L640 132 L638.5 127.5 L634 126 L638.5 124.5 Z" opacity="0.7"/>
+  </g>
+
+  <!-- radial menu motif -->
+  <g transform="translate(1060 160)">
+    <circle r="118" fill="none" stroke="#ACA0E5" stroke-opacity="0.35" stroke-width="2"/>
+    <circle r="92" fill="#111A45" stroke="url(#ring)" stroke-width="3"/>
+    <g stroke="#091131" stroke-width="2">
+      <path d="M-32.82 -81.65 A88 88 0 0 1 32.82 -81.65 L12.68 -31.55 A34 34 0 0 0 -12.68 -31.55 Z" fill="#1C2560"/>
+      <path d="M34.53 -80.94 A88 88 0 0 1 80.94 -34.53 L31.27 -13.34 A34 34 0 0 0 13.34 -31.27 Z" fill="#ACA0E5"/>
+      <path d="M81.65 -32.82 A88 88 0 0 1 81.65 32.82 L31.55 12.68 A34 34 0 0 0 31.55 -12.68 Z" fill="#1C2560"/>
+      <path d="M80.94 34.53 A88 88 0 0 1 34.53 80.94 L13.34 31.27 A34 34 0 0 0 31.27 13.34 Z" fill="#1C2560"/>
+      <path d="M32.82 81.65 A88 88 0 0 1 -32.82 81.65 L-12.68 31.55 A34 34 0 0 0 12.68 31.55 Z" fill="#1C2560"/>
+      <path d="M-34.53 80.94 A88 88 0 0 1 -80.94 34.53 L-31.27 13.34 A34 34 0 0 0 -13.34 31.27 Z" fill="#1C2560"/>
+      <path d="M-81.65 32.82 A88 88 0 0 1 -81.65 -32.82 L-31.55 -12.68 A34 34 0 0 0 -31.55 12.68 Z" fill="#1C2560"/>
+      <path d="M-80.94 -34.53 A88 88 0 0 1 -34.53 -80.94 L-13.34 -31.27 A34 34 0 0 0 -31.27 -13.34 Z" fill="#1C2560"/>
+    </g>
+    <g font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">
+      <text x="0.0" y="-58.0" fill="#C9C3EE">Hoodie</text>
+      <text x="43.8" y="-39.8" fill="#091131">Glow</text>
+      <text x="62.0" y="4.0" fill="#C9C3EE">Tan</text>
+      <text x="43.8" y="47.8" fill="#C9C3EE">Socks</text>
+      <text x="0.0" y="66.0" fill="#C9C3EE">Hair</text>
+      <text x="-43.8" y="47.8" fill="#C9C3EE">Eyes</text>
+      <text x="-62.0" y="4.0" fill="#C9C3EE">Ears</text>
+      <text x="-43.8" y="-39.8" fill="#C9C3EE">Tail</text>
+    </g>
+    <circle r="28" fill="#091131" stroke="#3B4895" stroke-width="1.5"/>
+    <path d="M-9 -2 L-2 6 L11 -9" fill="none" stroke="#ACA0E5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- small slider -->
+  <g transform="translate(760 210)">
+    <rect width="150" height="8" rx="4" fill="#111A45"/>
+    <rect width="96" height="8" rx="4" fill="#7F9CF5"/>
+    <circle cx="96" cy="4" r="10" fill="#091131" stroke="#7F9CF5" stroke-width="3"/>
+    <text x="0" y="-12" fill="#E9E6FA" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="13">C/Chest Size</text>
+  </g>
+  <g transform="translate(760 122)">
+    <rect width="52" height="28" rx="14" fill="#ACA0E5"/>
+    <circle cx="38" cy="14" r="10" fill="#091131"/>
+    <text x="64" y="19" fill="#E9E6FA" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="13">T/Hoodie</text>
+  </g>
+
+  <text x="72" y="140" fill="#F3F1FF" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-1">Avatar Suite</text>
+  <text x="74" y="186" fill="#C9C3EE" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="22">Toggles, sliders and menus for VRChat avatars in Unity</text>
+  <g font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">
+    <rect x="74" y="216" width="118" height="30" rx="15" fill="#111A45" stroke="#3B4895"/>
+    <text x="133" y="236" fill="#C9C3EE" text-anchor="middle">Unity 2022.3</text>
+    <rect x="202" y="216" width="140" height="30" rx="15" fill="#111A45" stroke="#3B4895"/>
+    <text x="272" y="236" fill="#C9C3EE" text-anchor="middle">VRChat SDK 3.10</text>
+    <rect x="352" y="216" width="154" height="30" rx="15" fill="#111A45" stroke="#3B4895"/>
+    <text x="429" y="236" fill="#C9C3EE" text-anchor="middle">Works with VRCFury</text>
+  </g>
+</svg>

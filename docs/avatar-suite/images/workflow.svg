@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Workflow: Toggle and Slider components on the avatar, Build, three generated files, assigned to the Avatar Descriptor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#ACA0E5"/>
+    </marker>
+    <!-- Star River: night navy, indigo, lavender glow, periwinkle, deep navy -->
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#091131"/>
+      <stop offset="0.38" stop-color="#2C2C84"/>
+      <stop offset="0.64" stop-color="#7369C4"/>
+      <stop offset="0.82" stop-color="#3B4895"/>
+      <stop offset="1" stop-color="#091741"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <g font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif">
+
+    <!-- 1. components -->
+    <rect x="32" y="40" width="300" height="220" rx="14" fill="#0F1742" stroke="#3B4895"/>
+    <text x="52" y="72" fill="#F3F1FF" font-size="18" font-weight="700">1 · Components</text>
+    <g font-size="14">
+      <rect x="52" y="90" width="260" height="44" rx="8" fill="#1A2358"/>
+      <rect x="64" y="102" width="20" height="20" rx="5" fill="#ACA0E5"/>
+      <text x="74" y="117" fill="#091131" font-size="12" font-weight="700" text-anchor="middle">T</text>
+      <text x="96" y="110" fill="#E9E6FA" font-weight="600">Toggle · Hoodie</text>
+      <text x="96" y="127" fill="#C9C3EE" font-size="12">Hoodie on · Shrink_Chest 0 → 100</text>
+      <rect x="52" y="144" width="260" height="44" rx="8" fill="#1A2358"/>
+      <rect x="64" y="156" width="20" height="20" rx="5" fill="#7F9CF5"/>
+      <text x="74" y="171" fill="#091131" font-size="12" font-weight="700" text-anchor="middle">S</text>
+      <text x="96" y="164" fill="#E9E6FA" font-weight="600">Slider · Chest Size</text>
+      <text x="96" y="181" fill="#C9C3EE" font-size="12">Shrink_Chest 0 → 100</text>
+      <rect x="52" y="198" width="260" height="44" rx="8" fill="#1A2358"/>
+      <rect x="64" y="210" width="20" height="20" rx="5" fill="#7F9CF5"/>
+      <text x="74" y="225" fill="#091131" font-size="12" font-weight="700" text-anchor="middle">S</text>
+      <text x="96" y="218" fill="#E9E6FA" font-weight="600">Slider · UV Offset</text>
+      <text x="96" y="235" fill="#C9C3EE" font-size="12">8 stops · stepped</text>
+    </g>
+
+    <!-- 2. build -->
+    <line x1="340" y1="150" x2="408" y2="150" stroke="#ACA0E5" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="416" y="110" width="160" height="80" rx="14" fill="#ACA0E5"/>
+    <text x="496" y="145" fill="#091131" font-size="18" font-weight="700" text-anchor="middle">2 · Build</text>
+    <text x="496" y="168" fill="#1E2266" font-size="13" text-anchor="middle">Tools → Avatar Suite</text>
+
+    <!-- 3. generated -->
+    <line x1="584" y1="150" x2="652" y2="150" stroke="#ACA0E5" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="660" y="40" width="270" height="220" rx="14" fill="#0F1742" stroke="#3B4895"/>
+    <text x="680" y="72" fill="#F3F1FF" font-size="18" font-weight="700">3 · Generated/</text>
+    <g font-size="14">
+      <rect x="680" y="90" width="230" height="44" rx="8" fill="#1A2358"/>
+      <text x="694" y="117" fill="#E9E6FA" font-weight="600">Avatar FX.controller</text>
+      <rect x="680" y="144" width="230" height="44" rx="8" fill="#1A2358"/>
+      <text x="694" y="171" fill="#E9E6FA" font-weight="600">Avatar Menu.asset</text>
+      <rect x="680" y="198" width="230" height="44" rx="8" fill="#1A2358"/>
+      <text x="694" y="225" fill="#E9E6FA" font-weight="600">Avatar Params.asset</text>
+    </g>
+
+    <!-- 4. descriptor -->
+    <line x1="938" y1="150" x2="1006" y2="150" stroke="#ACA0E5" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="1014" y="90" width="154" height="120" rx="14" fill="#0F1742" stroke="#3B4895"/>
+    <text x="1091" y="126" fill="#F3F1FF" font-size="18" font-weight="700" text-anchor="middle">4 · Avatar</text>
+    <text x="1091" y="152" fill="#C9C3EE" font-size="13" text-anchor="middle">Descriptor</text>
+    <text x="1091" y="170" fill="#C9C3EE" font-size="13" text-anchor="middle">FX, menu,</text>
+    <text x="1091" y="188" fill="#C9C3EE" font-size="13" text-anchor="middle">parameters</text>
+  </g>
+</svg>

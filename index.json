@@ -1,0 +1,80 @@
+{
+    "name":  "Sai\u0027s VRChat packages",
+    "id":  "io.github.sairenix.vpm",
+    "url":  "https://sairenix.github.io/vpm/index.json",
+    "author":  "Sai",
+    "packages":  {
+                     "com.sairenix.avatarsuite":  {
+                                                      "versions":  {
+                                                                       "0.7.2":  {
+                                                                                     "name":  "com.sairenix.avatarsuite",
+                                                                                     "displayName":  "Avatar Suite",
+                                                                                     "version":  "0.7.2",
+                                                                                     "unity":  "2022.3",
+                                                                                     "description":  "Unity editor tools for VRChat avatars: edits the avatar\u0027s own toggles, menu and parameters, Poiyomi support and material looks, outfit imports, Setup Sync, texture memory checks, a project organizer and editor tools.",
+                                                                                     "author":  {
+                                                                                                    "name":  "Sai"
+                                                                                                },
+                                                                                     "license":  "GPL-3.0-only",
+                                                                                     "documentationUrl":  "https://sairenix.github.io/vpm/docs/avatar-suite/",
+                                                                                     "vpmDependencies":  {
+                                                                                                             "com.vrchat.avatars":  "\u003e=3.10.6"
+                                                                                                         },
+                                                                                     "url":  "https://github.com/Sairenix/vpm/releases/download/com.sairenix.avatarsuite-0.7.2/com.sairenix.avatarsuite-0.7.2.zip",
+                                                                                     "zipSHA256":  "5bf861244c6aa2665b80ba9694e6cd75c5748acd2215aa1e765491434e2748a6"
+                                                                                 },
+                                                                       "0.8.0":  {
+                                                                                     "name":  "com.sairenix.avatarsuite",
+                                                                                     "displayName":  "Avatar Suite",
+                                                                                     "version":  "0.8.0",
+                                                                                     "unity":  "2022.3",
+                                                                                     "description":  "Unity editor tools for VRChat avatars: edits the avatar\u0027s own toggles, menu and parameters, Poiyomi support and material looks, outfit imports, Setup Sync, texture memory checks, a project organizer and editor tools.",
+                                                                                     "author":  {
+                                                                                                    "name":  "Sai"
+                                                                                                },
+                                                                                     "license":  "GPL-3.0-only",
+                                                                                     "documentationUrl":  "https://sairenix.github.io/vpm/docs/avatar-suite/",
+                                                                                     "vpmDependencies":  {
+                                                                                                             "com.vrchat.avatars":  "\u003e=3.10.6"
+                                                                                                         },
+                                                                                     "url":  "https://github.com/Sairenix/vpm/releases/download/com.sairenix.avatarsuite-0.8.0/com.sairenix.avatarsuite-0.8.0.zip",
+                                                                                     "zipSHA256":  "86b5f0268ee73eadc3478925ac52fa0a5b20c40e0a3ba5acbbd289ec3f5ab0a0"
+                                                                                 },
+                                                                       "0.8.1":  {
+                                                                                     "name":  "com.sairenix.avatarsuite",
+                                                                                     "displayName":  "Avatar Suite",
+                                                                                     "version":  "0.8.1",
+                                                                                     "unity":  "2022.3",
+                                                                                     "description":  "Unity editor tools for VRChat avatars: edits the avatar\u0027s own toggles, menu and parameters, Poiyomi support and material looks, outfit imports, Setup Sync, texture memory checks, a project organizer and editor tools.",
+                                                                                     "author":  {
+                                                                                                    "name":  "Sai"
+                                                                                                },
+                                                                                     "license":  "GPL-3.0-only",
+                                                                                     "documentationUrl":  "https://sairenix.github.io/vpm/docs/avatar-suite/",
+                                                                                     "vpmDependencies":  {
+                                                                                                             "com.vrchat.avatars":  "\u003e=3.10.6"
+                                                                                                         },
+                                                                                     "url":  "https://github.com/Sairenix/vpm/releases/download/com.sairenix.avatarsuite-0.8.1/com.sairenix.avatarsuite-0.8.1.zip",
+                                                                                     "zipSHA256":  "3338c08903e02be8a96368a85fa9e9fe294f888162716f9ae730eabf08af06d2"
+                                                                                 },
+                                                                       "0.8.2":  {
+                                                                                     "name":  "com.sairenix.avatarsuite",
+                                                                                     "displayName":  "Avatar Suite",
+                                                                                     "version":  "0.8.2",
+                                                                                     "unity":  "2022.3",
+                                                                                     "description":  "Unity editor tools for VRChat avatars: edits the avatar\u0027s own toggles, menu and parameters, Poiyomi support and material looks, outfit imports, Setup Sync, texture memory checks, a project organizer and editor tools.",
+                                                                                     "author":  {
+                                                                                                    "name":  "Sai"
+                                                                                                },
+                                                                                     "license":  "GPL-3.0-only",
+                                                                                     "documentationUrl":  "https://sairenix.github.io/vpm/docs/avatar-suite/",
+                                                                                     "vpmDependencies":  {
+                                                                                                             "com.vrchat.avatars":  "\u003e=3.10.6"
+                                                                                                         },
+                                                                                     "url":  "https://github.com/Sairenix/vpm/releases/download/com.sairenix.avatarsuite-0.8.2/com.sairenix.avatarsuite-0.8.2.zip",
+                                                                                     "zipSHA256":  "85e17f34d839504766389c7372713f1754d86240cee3b9d7e227465cb1e24a7e"
+                                                                                 }
+                                                                   }
+                                                  }
+                 }
+}

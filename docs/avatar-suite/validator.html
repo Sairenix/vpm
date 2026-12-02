@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Validator · Avatar Suite manual</title>
+<meta name="description" content="The Validator tab runs every check a build runs, without writing files or changing anything, and lists what it finds.">
+<link rel="canonical" href="https://sairenix.github.io/vpm/docs/avatar-suite/validator">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sai's VRChat tools">
+<meta property="og:title" content="Validator · Avatar Suite manual">
+<meta property="og:description" content="The Validator tab runs every check a build runs, without writing files or changing anything, and lists what it finds.">
+<meta property="og:url" content="https://sairenix.github.io/vpm/docs/avatar-suite/validator">
+<meta property="og:image" content="https://sairenix.github.io/vpm/docs/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Avatar Suite: Unity editor tools for VRChat avatars">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2C2C84">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230C1022'/%3E%3Cpath d='M16 6 L18 14 L26 16 L18 18 L16 26 L14 18 L6 16 L14 14 Z' fill='%23B6A9F2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="../assets/docs.css?v=c18340d1">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../assets/docs.js?v=c18340d1" defer></script>
+</head>
+<body class="doc" data-search="search.json">
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="./"><img src="../assets/toggle.png" alt=""><b>Avatar Suite</b><span>manual</span></a>
+    <button class="search" type="button" data-open-search><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>Search the manual<span class="kbd">Ctrl K</span></button>
+    <nav class="links" aria-label="Site">
+      <a href="changelog">Changelog</a>
+      <a href="../../">Package listing</a>
+    </nav>
+  </header>
+  <div class="cols">
+    <button class="navbtn" type="button" aria-expanded="false" aria-controls="side"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>Contents<span>Validator</span></button>
+    <aside class="side" id="side" aria-label="Manual">
+      <div><h4>Start</h4><div class="nav">
+        <a href="overview"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 11v6M12 7h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>What is Avatar Suite?</a>
+        <a href="getting-started"><img src="../assets/tab-home.png" alt="">Getting started</a>
+        <a href="first-avatar"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h5v-5h5V8h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Your first avatar</a>
+      </div></div>
+      <div><h4>Working on the avatar</h4><div class="nav">
+        <a href="toggles"><img src="../assets/tab-toggles.png" alt="">Toggles</a>
+        <a class="sub" href="toggle-actions">Toggle actions</a>
+        <a href="poiyomi"><img src="../assets/tab-poiyomi.png" alt="">Poiyomi</a>
+        <a href="materials"><img src="../assets/tab-materials.png" alt="">Material looks</a>
+        <a href="outfits"><img src="../assets/tab-outfits.png" alt="">Outfits</a>
+      </div></div>
+      <div><h4>Checking it</h4><div class="nav">
+        <a class="on" aria-current="page" href="validator"><img src="../assets/tab-validator.png" alt="">Validator</a>
+        <a href="performance"><img src="../assets/tab-performance.png" alt="">Performance</a>
+      </div></div>
+      <div><h4>Project</h4><div class="nav">
+        <a href="organizer"><img src="../assets/tab-organizer.png" alt="">Organizer</a>
+        <a href="imports"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Imports and folders</a>
+        <a href="settings"><img src="../assets/tab-settings.png" alt="">Settings</a>
+      </div></div>
+      <div><h4>More</h4><div class="nav">
+        <a href="editor-tools"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16M5 8h6M5 14h6M5 20h6M15 8h4M15 14h4M15 20h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Editor tools</a>
+        <a href="output"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>What Build writes</a>
+        <a href="development"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M3 6h.01M3 12h.01M3 18h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Development</a>
+      </div></div>
+    </aside>
+    <main class="main">
+      <div class="crumb"><a href="../">Docs</a><span aria-hidden="true">/</span><a href="./">Avatar Suite</a><span aria-hidden="true">/</span><span>Checking it</span><span aria-hidden="true">/</span><span>Validator</span></div>
+      <h1>Validator</h1>
+      <p class="lede">The Validator tab runs every check a build runs, without writing files or changing anything, and lists what it finds. <strong>Check full upload</strong> goes further and runs VRChat's own build steps on a copy of the avatar.</p>
+      <span class="where"><img src="../assets/tab-validator.png" alt="">In the window: <b>Validator</b> tab</span>
+<ol><li>Fix the errors, because they stop a build.</li><li>Read the warnings, and fix the ones for things you expect to work.</li><li>Before uploading, click <strong>Check full upload</strong> to see the real synced bits, parameters and layers.</li></ol>
+<h2 id="errors-warnings-and-notes">Errors, warnings and notes <a class="anc" href="#errors-warnings-and-notes" aria-label="Link to Errors, warnings and notes">#</a></h2>
+<p>The list updates as you work; <strong>Refresh</strong> runs the checks again. Errors come first, then warnings, each as a group with its count, one line per problem: what's wrong, then its fixes, and <strong>Select</strong> at the right. <strong>Select</strong> shows the toggle in the <a href="toggles">Toggles</a> tab. With nothing to report, the list reads <strong>No errors or warnings</strong>.</p>
+<ul><li><strong>Errors</strong> stop a build.</li><li><strong>Warnings</strong> don't stop a build, but usually mean something won't work as you expect.</li><li><strong>Notes</strong> explain how the avatar's toggles work together. They fold into one &quot;3 notes&quot; row and aren't counted anywhere.</li></ul>
+<p>The same counts show in the top bar, on Home and on the Validator's badge in the sidebar: red with the number of errors when there are any, else amber with the number of warnings.</p>
+<p>Texture memory isn't a warning. When textures have a format fix, one line says so (&quot;Texture memory 131.3 MB (Poor): 6 textures have a fix&quot;) with <strong>Open Performance</strong>; the Performance tab's badge counts them.</p>
+<h2 id="what-the-validator-checks">What the Validator checks <a class="anc" href="#what-the-validator-checks" aria-label="Link to What the Validator checks">#</a></h2>
+<p>Errors, for the <a href="toggles#changes-wait-until-you-build">changes not built yet</a>:</p>
+<ul><li>Synced parameters would need more than VRChat's 256 bits.</li><li>A new toggle uses a parameter another toggle already uses, or has no name.</li><li>A change Build can't write where the toggle lives, for example a Custom toggle, or a layer that can't move into the blend tree. The <a href="toggles#what-cant-be-edited">Toggles</a> tab says why in the toggle's status line.</li><li>A menu icon over 256×256, yours included. <strong>Set import size to 256 (applies now)</strong> on the error fixes it; see <a href="toggles#names-and-icons">Names and icons</a>.</li></ul>
+<p>Warnings, for the toggles as they'll be built (with your changes). Each has <strong>Select</strong> and a fix where there is one. Fixes that end in <strong>(applies now)</strong> change a material or renderer at once; the others, such as <strong>Remove action</strong>, are changes not built yet. Each warning about an action also offers <strong>Remove action</strong>. The toggle shows the same warnings in its status line.</p>
+<ul><li><strong>Object not found:</strong> an action changes an object that isn't on the avatar. If the avatar's <a href="outfits#path-aliases">path aliases</a> point to another object, <strong>Use</strong> and its path changes the action to it.</li><li><strong>No Skinned Mesh Renderer</strong> or <strong>Blend shape not found:</strong> a blendshape action's object has no Skinned Mesh Renderer, or its mesh has no blendshape by that name.</li><li><strong>No renderer</strong> or <strong>No material:</strong> a material property action's object has no renderer, or the renderer no material.</li><li><strong>Material has no such property:</strong> no material on the renderer has the property. When a locked Poiyomi material left it out, <strong>Add to the material (applies now)</strong> unlocks the material through Poiyomi, marks the property Animated (Renamed Animated when the action uses the material's suffixed name) and locks it again. If the property belongs to a feature that's switched off in the material, the locked shader still leaves it out, and a message says so. Turn the feature on in Poiyomi's inspector, or remove the action.</li><li><strong>Property can't be animated:</strong> the shader marks the property DoNotAnimate.</li><li><strong>Texture property:</strong> a texture can't be animated in a blend tree; use <code>&lt;texture&gt;_ST</code> for tiling and offset.</li><li><strong>Poiyomi property not marked Animated:</strong> on an unlocked Poiyomi material, so locking would bake it. <strong>Mark Animated (applies now)</strong> marks it.</li><li><strong>Nothing to do:</strong> a toggle, button or slider with no actions and no rules. <strong>Remove toggle</strong> (or <strong>Remove button</strong>, <strong>Remove slider</strong>) removes it.</li><li><strong>Group option without actions</strong> and <strong>Puppet without directions:</strong> an option or puppet that does nothing yet.</li><li><strong>Set in more than one direction:</strong> a Four Axis puppet sets the same thing in two directions, so they add up.</li><li><strong>Rule without a target:</strong> a rule that sets nothing, a parameter the avatar doesn't have, or a puppet. <strong>Remove rule</strong> removes it.</li><li><strong>Slider points changed</strong> and <strong>Slider values resampled:</strong> the values were resampled at the new points; check them.</li><li><strong>Anchor override and bounds not set:</strong> renderers don't use the Spine as anchor override, or skinned meshes have different bounds. <strong>Set anchor and bounds (applies now)</strong>; see <a href="imports#setting-up-an-outfit">Setting up an outfit</a>.</li><li>For the <a href="toggles#global-brightness-controls">global brightness controls</a>: <strong>Locked material</strong> (unlock it so Build can set it up), <strong>Materials not set up</strong> (<strong>Set up all (applies now)</strong>), and <strong>Global control misses some materials</strong> (<strong>Add them</strong>).</li></ul>
+<h2 id="information">Information <a class="anc" href="#information" aria-label="Link to Information">#</a></h2>
+<ul><li><strong>Shared value:</strong> two or more controls in the blend tree set the same number, for example a blendshape. Numbers combine, so the higher value wins.</li><li><strong>Colors kept on layers:</strong> two or more toggles set the same color. Colors can't be combined in a blend tree, so each keeps its own layer, and the one lower in the FX wins.</li><li><strong>Toggles that could be in the blend tree:</strong> your toggles on separate layers that could move into the Avatar Suite blend tree, where they'd cost less to run. <strong>Select</strong> shows the first in the Toggles tab, where <strong>Convert to blend tree</strong> moves it. See <a href="toggles#blend-tree-or-layer">Blend tree or layer</a>.</li></ul>
+<h2 id="check-full-upload">Check full upload <a class="anc" href="#check-full-upload" aria-label="Link to Check full upload">#</a></h2>
+<p><strong>Check full upload</strong> runs VRChat's build steps on a temporary copy of the avatar, the same way an upload does, including what other tools such as VRCFury add. It then shows, under <strong>Full upload</strong>, the real synced bits, parameter count and FX layers, with errors for anything over VRChat's limits.</p>
+<div class="help warn"><span class="ic" aria-hidden="true"><span>!</span></span><div><span class="sr">Warning: </span><p>Like an upload, this locks Poiyomi materials. It asks before it starts.</p></div></div>
+<p>It also warns about material properties that don't exist after locking, so animating them does nothing. This usually means the property isn't marked Animated, or its feature is turned off in the material.</p>
+      <nav class="pn" aria-label="Previous and next page">
+        <a href="outfits"><small>Previous</small><b>← Outfits</b></a>
+        <a class="nx" href="performance"><small>Next</small><b>Performance →</b></a>
+      </nav>
+    </main>
+    <aside class="rail" aria-label="On this page">
+      <h4>On this page</h4>
+      <div class="toc">
+        <span class="bead" aria-hidden="true"></span>
+        <a href="#errors-warnings-and-notes">Errors, warnings and notes</a>
+        <a href="#what-the-validator-checks">What the Validator checks</a>
+        <a href="#information">Information</a>
+        <a href="#check-full-upload">Check full upload</a>
+      </div>
+    </aside>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Editor tools · Avatar Suite manual</title>
+<meta name="description" content="Optional extras for working in Unity: section hints in the Avatar Suite window, icons, guide lines and active checkboxes in the Hierarchy window, and Scene V…">
+<link rel="canonical" href="https://sairenix.github.io/vpm/docs/avatar-suite/editor-tools">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sai's VRChat tools">
+<meta property="og:title" content="Editor tools · Avatar Suite manual">
+<meta property="og:description" content="Optional extras for working in Unity: section hints in the Avatar Suite window, icons, guide lines and active checkboxes in the Hierarchy window, and Scene V…">
+<meta property="og:url" content="https://sairenix.github.io/vpm/docs/avatar-suite/editor-tools">
+<meta property="og:image" content="https://sairenix.github.io/vpm/docs/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Avatar Suite: Unity editor tools for VRChat avatars">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2C2C84">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230C1022'/%3E%3Cpath d='M16 6 L18 14 L26 16 L18 18 L16 26 L14 18 L6 16 L14 14 Z' fill='%23B6A9F2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="../assets/docs.css?v=c18340d1">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../assets/docs.js?v=c18340d1" defer></script>
+</head>
+<body class="doc" data-search="search.json">
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="./"><img src="../assets/toggle.png" alt=""><b>Avatar Suite</b><span>manual</span></a>
+    <button class="search" type="button" data-open-search><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>Search the manual<span class="kbd">Ctrl K</span></button>
+    <nav class="links" aria-label="Site">
+      <a href="changelog">Changelog</a>
+      <a href="../../">Package listing</a>
+    </nav>
+  </header>
+  <div class="cols">
+    <button class="navbtn" type="button" aria-expanded="false" aria-controls="side"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>Contents<span>Editor tools</span></button>
+    <aside class="side" id="side" aria-label="Manual">
+      <div><h4>Start</h4><div class="nav">
+        <a href="overview"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 11v6M12 7h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>What is Avatar Suite?</a>
+        <a href="getting-started"><img src="../assets/tab-home.png" alt="">Getting started</a>
+        <a href="first-avatar"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h5v-5h5V8h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Your first avatar</a>
+      </div></div>
+      <div><h4>Working on the avatar</h4><div class="nav">
+        <a href="toggles"><img src="../assets/tab-toggles.png" alt="">Toggles</a>
+        <a class="sub" href="toggle-actions">Toggle actions</a>
+        <a href="poiyomi"><img src="../assets/tab-poiyomi.png" alt="">Poiyomi</a>
+        <a href="materials"><img src="../assets/tab-materials.png" alt="">Material looks</a>
+        <a href="outfits"><img src="../assets/tab-outfits.png" alt="">Outfits</a>
+      </div></div>
+      <div><h4>Checking it</h4><div class="nav">
+        <a href="validator"><img src="../assets/tab-validator.png" alt="">Validator</a>
+        <a href="performance"><img src="../assets/tab-performance.png" alt="">Performance</a>
+      </div></div>
+      <div><h4>Project</h4><div class="nav">
+        <a href="organizer"><img src="../assets/tab-organizer.png" alt="">Organizer</a>
+        <a href="imports"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Imports and folders</a>
+        <a href="settings"><img src="../assets/tab-settings.png" alt="">Settings</a>
+      </div></div>
+      <div><h4>More</h4><div class="nav">
+        <a class="on" aria-current="page" href="editor-tools"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16M5 8h6M5 14h6M5 20h6M15 8h4M15 14h4M15 20h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Editor tools</a>
+        <a href="output"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>What Build writes</a>
+        <a href="development"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M3 6h.01M3 12h.01M3 18h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Development</a>
+      </div></div>
+    </aside>
+    <main class="main">
+      <div class="crumb"><a href="../">Docs</a><span aria-hidden="true">/</span><a href="./">Avatar Suite</a><span aria-hidden="true">/</span><span>More</span><span aria-hidden="true">/</span><span>Editor tools</span></div>
+      <h1>Editor tools</h1>
+      <p class="lede">Optional extras for working in Unity: section hints in the Avatar Suite window, icons, guide lines and active checkboxes in the Hierarchy window, and Scene View Screenshot, which saves what the Scene view shows to PNG files at any size.</p>
+<p>All three are on by default, and the first setup asks about Hierarchy upgrades and Scene View Screenshot. To turn one off later, or one part of Hierarchy upgrades, use <a href="settings#editor-tools">Settings → Editor tools</a>.</p>
+<h2 id="section-hints">Section hints <a class="anc" href="#section-hints" aria-label="Link to Section hints">#</a></h2>
+<p>Section hints put a <strong>?</strong> next to each tab title in the Avatar Suite window, and next to some section titles. Hover it to see what that part does and the steps to use it. Click it to keep the hint open; its link opens the matching page of this manual.</p>
+<h2 id="hierarchy-upgrades">Hierarchy upgrades <a class="anc" href="#hierarchy-upgrades" aria-label="Link to Hierarchy upgrades">#</a></h2>
+<p>Hierarchy upgrades add to Unity's <strong>Hierarchy</strong> window. Only the active checkboxes change the scene. Each part has its own switch:</p>
+<ul><li><strong>Component icons:</strong> one icon per kind of component at the end of the row, with a count such as <strong>×3</strong> when an object has several. Hover an icon to see the components behind it. After six kinds, a <strong>+N</strong> says how many more.</li><li><strong>Guide lines:</strong> lines from each parent down to its children.</li><li><strong>Alternating rows:</strong> every other row is slightly lighter.</li><li><strong>Avatar Suite marks:</strong> a switch icon on objects that a toggle of the avatar turns on or off, as built. Hover it to see which toggle.</li><li><strong>Active checkboxes:</strong> a checkbox at the end of each row turns the object on or off, like the one at the top of the Inspector. If the row is part of the selection, every selected object changes with it. <strong>Ctrl+Z</strong> undoes it.</li></ul>
+<h2 id="scene-view-screenshot">Scene View Screenshot <a class="anc" href="#scene-view-screenshot" aria-label="Link to Scene View Screenshot">#</a></h2>
+<ol><li>Click in the Scene view you want to capture.</li><li>Open <strong>Tools → Avatar Suite → Scene View Screenshot</strong>, or click <strong>Open</strong> next to it in Settings.</li><li>Set the size, camera and where to save.</li><li>Click <strong>Capture</strong>.</li></ol>
+<p>If the live preview slows the editor down, turn off <strong>Live preview</strong>.</p>
+<details>
+<summary>Size, camera and file options</summary>
+<ul><li><strong>Pixels:</strong> width and height, up to 16384 or what your graphics card allows. <strong>Presets</strong> are 1080p, 1440p, 4K, 8K, <strong>Square</strong> and <strong>Scene view</strong>.</li><li><strong>Projection:</strong> <strong>Scene view</strong> uses the Scene view as it is. <strong>Perspective</strong> and <strong>Orthographic</strong> override it. With <strong>Orthographic</strong>, set the <strong>Size</strong> and the <strong>Distance</strong> back from the Scene view camera; <strong>Fit to selection</strong> sets the size so the selected object fits.</li><li><strong>Background:</strong> <strong>Transparent</strong> saves the PNG with a transparent background. It needs Forward rendering and no skybox in the view, and post processing on the scene camera can make the background solid again.</li><li><strong>Anti-aliasing:</strong> Off, 2×, 4× or 8× MSAA.</li><li><strong>Folder:</strong> a relative folder is inside the project folder, next to <code>Assets</code>, so captures aren't imported.</li><li><strong>Name:</strong> a prefix, the selected object's name, and the date and time if <strong>Add date and time</strong> is on. Without the date, a capture with the same name replaces the last one.</li><li><strong>Show the file when done:</strong> opens the folder with the new file after a capture.</li></ul>
+</details>
+<details>
+<summary>One capture per object</summary>
+<p>To capture several objects one at a time, for example every outfit, add them to the list. Each capture turns off the other listed objects and saves a file named after the object.</p>
+<ol><li>Add the objects: drag them in from the Hierarchy, or use <strong>Add the outfits</strong>, <strong>Add selected</strong> or <strong>Add children</strong>. <strong>Sort A–Z</strong>, <strong>Clear</strong> and each row's <strong>Remove</strong> change the list.</li><li>Optional: to leave the objects as the last capture set them, untick <strong>Put the objects back as they were afterwards</strong>. It's ticked by default.</li><li>Click <strong>Capture N objects</strong>.</li></ol>
+</details>
+      <nav class="pn" aria-label="Previous and next page">
+        <a href="settings"><small>Previous</small><b>← Settings</b></a>
+        <a class="nx" href="output"><small>Next</small><b>What Build writes →</b></a>
+      </nav>
+    </main>
+    <aside class="rail" aria-label="On this page">
+      <h4>On this page</h4>
+      <div class="toc">
+        <span class="bead" aria-hidden="true"></span>
+        <a href="#section-hints">Section hints</a>
+        <a href="#hierarchy-upgrades">Hierarchy upgrades</a>
+        <a href="#scene-view-screenshot">Scene View Screenshot</a>
+      </div>
+    </aside>
+  </div>
+</div>
+</body>
+</html>
